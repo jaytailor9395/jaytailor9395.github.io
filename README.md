@@ -122,6 +122,12 @@ Darek lakhan ma `"hi"` etle Hindi. Navu lakhan umero tyare `"hi"` na lakho to En
 2. **Build and deployment** ma **Source** ne **GitHub Actions** karo.
 3. **Actions** > **Website** > **Run workflow** dabavo. Lilu nishan ave etle website chalu.
 
+## Code ane security
+
+`js`, `css`, `sw.js` ane `tools` no code dabavelo che, sidho na badalvo. Vanchay evo asal code `jk-store-website-source.zip` ma che (malik pase). Ema badlo, pachhi `npm i` ane `node make-public.mjs <aa repo no folder>` chalavo. `data` ane `images` pehla jem j sidha badlay che.
+
+Website khali potani file ane JK-Store repo mathi j code, photo ke mahiti le che, biji badhi jagya browser roke che.
+
 ## Dhyan rakho
 
 Aa repo badha joi shake che. Password, key, token ke private file ahi kyarey na muko.

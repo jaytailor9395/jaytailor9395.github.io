@@ -6,3 +6,5 @@
 /sitemap.xml
 /robots.txt
 /card/
+/node_modules/
+/package-lock.json
