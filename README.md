@@ -100,7 +100,7 @@ JK-Store repo ma `store/<package>/trailer.mp4` muko, athva `info.json` ma `"vide
 
 ### APK sachi che ke nahi
 
-https://jaytailor9395.github.io/help/#check link mokalo. Loko tya APK file pasand kare etle sachi ke khoti dekhay.
+https://jaytailor9395.github.io/check/ link mokalo. Tya APK file ke download link banne check thay che. Lakhan `data/pages.json` ma `words` > `checkTitle`, `checkLead` vagere ma che.
 
 ### Google ma dekhadvu
 
