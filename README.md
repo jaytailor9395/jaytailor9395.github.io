@@ -98,6 +98,10 @@ https://jaytailor9395.github.io/card/ par loko naam lakhi ne card banave ane mok
 
 JK-Store repo ma `store/<package>/trailer.mp4` muko, athva `info.json` ma `"video": "https://..."` (YouTube) lakho. App page par jate dekhase.
 
+### APK sachi che ke nahi
+
+https://jaytailor9395.github.io/help/#check link mokalo. Loko tya APK file pasand kare etle sachi ke khoti dekhay.
+
 ### Google ma dekhadvu
 
 1. https://search.google.com/search-console kholo ane tamara Google account thi login karo.
