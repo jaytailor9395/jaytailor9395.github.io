@@ -1,0 +1,195 @@
+{
+  "updated": "2026-12-26",
+  "privacy": {
+    "title": { "en": "Privacy policy", "gu": "પ્રાઇવસી પોલિસી", "hi": "प्राइवेसी पॉलिसी" },
+    "lead": { "en": "The short version: no login, no ads, and we do not ask for your phone number or email.", "gu": "ટૂંકમાં: લોગિન નહીં, જાહેરાત નહીં, અને અમે તમારો ફોન નંબર કે ઇમેઇલ માગતા નથી.", "hi": "संक्षेप में: न लॉगिन, न विज्ञापन, और हम आपका फ़ोन नंबर या ईमेल नहीं माँगते।" },
+    "parts": [
+      {
+        "title": { "en": "What this covers", "gu": "આ શેના માટે છે", "hi": "यह किसके लिए है" },
+        "text": { "en": "This policy is for the JK Store Android app and this website. JK Store is made by JK in India.", "gu": "આ પોલિસી JK Store ની Android એપ અને આ વેબસાઇટ માટે છે. JK Store ભારતમાં JK એ બનાવી છે.", "hi": "यह पॉलिसी JK Store के Android ऐप और इस वेबसाइट के लिए है। JK Store भारत में JK ने बनाया है।" }
+      },
+      {
+        "title": { "en": "What stays on your phone", "gu": "શું ફક્ત તમારા ફોનમાં રહે છે", "hi": "क्या सिर्फ़ आपके फ़ोन में रहता है" },
+        "text": { "en": "Your profile name, points, lists, settings and the app log stay on your phone. JK Store looks at which apps are installed only to show the right Install, Update or Open button. That list is not sent anywhere.", "gu": "તમારું પ્રોફાઇલ નામ, પોઇન્ટ, લિસ્ટ, સેટિંગ અને એપ લોગ તમારા ફોનમાં જ રહે છે. કઈ એપ ઇન્સ્ટોલ છે એ JK Store ફક્ત સાચું Install, Update કે Open બટન બતાવવા જુએ છે. એ યાદી ક્યાંય મોકલાતી નથી.", "hi": "आपका प्रोफ़ाइल नाम, पॉइंट, लिस्ट, सेटिंग और ऐप लॉग आपके फ़ोन में ही रहते हैं। कौन से ऐप इंस्टॉल हैं, यह JK Store सिर्फ़ सही Install, Update या Open बटन दिखाने के लिए देखता है। वह सूची कहीं नहीं भेजी जाती।" }
+      },
+      {
+        "title": { "en": "What the internet sees", "gu": "ઇન્ટરનેટ પર શું દેખાય છે", "hi": "इंटरनेट पर क्या दिखता है" },
+        "text": { "en": "Apps, pictures and this website come from GitHub. When your phone downloads something, GitHub can see ordinary details such as your IP address, like any website does. GitHub handles that under its own privacy statement.", "gu": "એપ, ફોટા અને આ વેબસાઇટ GitHub પરથી આવે છે. તમારો ફોન કંઈ ડાઉનલોડ કરે ત્યારે GitHub ને IP એડ્રેસ જેવી સામાન્ય વિગત દેખાઈ શકે, જેમ દરેક વેબસાઇટને દેખાય છે. એ GitHub ની પોતાની પ્રાઇવસી પોલિસી પ્રમાણે સચવાય છે.", "hi": "ऐप, तस्वीरें और यह वेबसाइट GitHub से आती हैं। आपका फ़ोन कुछ डाउनलोड करता है तो GitHub को IP पते जैसी सामान्य जानकारी दिख सकती है, जैसे हर वेबसाइट को दिखती है। GitHub उसे अपनी प्राइवेसी पॉलिसी के अनुसार रखता है।" }
+      },
+      {
+        "title": { "en": "This website", "gu": "આ વેબસાઇટ", "hi": "यह वेबसाइट" },
+        "text": { "en": "It has no ads, no visitor counter and no tracking cookies. It saves your language and the last copy of the page in your browser, so it opens without internet. Clear the site's data in your browser to remove them. The file checker, phone check, festival cards and QR codes work on your phone. The name you type on a card is not sent to us. If you watch a trailer on YouTube, YouTube's own policy applies.", "gu": "અહીં જાહેરાત, મુલાકાતી ગણતરી કે ટ્રેકિંગ કૂકી નથી. તમારી ભાષા અને પેજની છેલ્લી નકલ તમારા બ્રાઉઝરમાં સચવાય છે, જેથી ઇન્ટરનેટ વગર પણ ખૂલે. કાઢવા માટે બ્રાઉઝરમાં આ સાઇટનો ડેટા સાફ કરો. ફાઇલ તપાસ, ફોન તપાસ, તહેવાર કાર્ડ અને QR કોડ તમારા ફોનમાં જ ચાલે છે. કાર્ડ પર લખેલું નામ અમને મોકલાતું નથી. YouTube પર ટ્રેલર જુઓ તો YouTube ની પોતાની પોલિસી લાગુ પડે છે.", "hi": "यहाँ विज्ञापन, आने वालों की गिनती या ट्रैकिंग कुकी नहीं है। आपकी भाषा और पेज की पिछली कॉपी आपके ब्राउज़र में सहेजी जाती है, ताकि इंटरनेट बिना भी खुले। हटाने के लिए ब्राउज़र में इस साइट का डेटा साफ़ करें। फ़ाइल जाँच, फ़ोन जाँच, त्योहार कार्ड और QR कोड आपके फ़ोन में ही चलते हैं। कार्ड पर लिखा नाम हमें नहीं भेजा जाता। YouTube पर ट्रेलर देखें तो YouTube की अपनी पॉलिसी लागू होती है।" }
+      },
+      {
+        "title": { "en": "Ratings and reviews", "gu": "રેટિંગ અને રિવ્યૂ", "hi": "रेटिंग और रिव्यू" },
+        "text": { "en": "Reviews are not open yet. When they are, writing one will be your choice. Your stars, text and name, if you add one, will be public and kept on Google Firebase with an anonymous ID. You will be able to change or delete your own review.", "gu": "રિવ્યૂ હજી ચાલુ નથી. ચાલુ થશે ત્યારે લખવું કે નહીં એ તમારી મરજી રહેશે. તમારા સ્ટાર, લખાણ અને નામ (લખો તો) બધાને દેખાશે અને અનામી ID સાથે Google Firebase પર રહેશે. તમારો રિવ્યૂ તમે બદલી કે કાઢી શકશો.", "hi": "रिव्यू अभी चालू नहीं हैं। चालू होने पर लिखना आपकी मर्ज़ी होगी। आपके स्टार, लेख और नाम (अगर लिखें) सबको दिखेंगे और एक अनाम ID के साथ Google Firebase पर रहेंगे। अपना रिव्यू आप बदल या हटा सकेंगे।" }
+      },
+      {
+        "title": { "en": "App usage", "gu": "એપનો વપરાશ", "hi": "ऐप का इस्तेमाल" },
+        "text": { "en": "JK Store can see app usage only if you turn that permission on. It uses it to look at JK Store's own apps, and the result stays on your phone.", "gu": "એપ વપરાશની પરવાનગી તમે ચાલુ કરો તો જ JK Store એ જોઈ શકે. એ ફક્ત JK Store ની એપ માટે વપરાય છે અને પરિણામ તમારા ફોનમાં જ રહે છે.", "hi": "JK Store ऐप का इस्तेमाल तभी देख सकता है जब आप वह अनुमति चालू करें। यह सिर्फ़ JK Store के ऐप के लिए है और नतीजा आपके फ़ोन में ही रहता है।" }
+      },
+      {
+        "title": { "en": "Voice search and the security scan", "gu": "બોલીને શોધવું અને સુરક્ષા તપાસ", "hi": "बोलकर खोजना और सुरक्षा जाँच" },
+        "text": { "en": "When you tap the mic, your phone's own voice service, such as Google, turns speech into text. JK Store does not record or keep it. The security scan connects to test sites such as badssl.com to check that fake certificates are blocked. The result stays on your phone unless you share it.", "gu": "માઇક દબાવો ત્યારે તમારા ફોનની વૉઇસ સેવા (જેમ કે Google) અવાજને લખાણમાં ફેરવે છે. JK Store એ રેકોર્ડ કે સેવ કરતું નથી. સુરક્ષા તપાસ badssl.com જેવી ટેસ્ટ સાઇટ સાથે જોડાય છે, ફક્ત નકલી સર્ટિફિકેટ રોકાય છે કે નહીં એ જોવા. તમે શેર ન કરો ત્યાં સુધી પરિણામ ફોનમાં જ રહે છે.", "hi": "माइक दबाने पर आपके फ़ोन की वॉइस सेवा, जैसे Google, आवाज़ को लिखावट में बदलती है। JK Store उसे रिकॉर्ड या सेव नहीं करता। सुरक्षा जाँच badssl.com जैसी टेस्ट साइट से जुड़ती है, सिर्फ़ यह देखने के लिए कि नकली सर्टिफ़िकेट रुकते हैं। जब तक आप शेयर न करें, नतीजा फ़ोन में ही रहता है।" }
+      },
+      {
+        "title": { "en": "When you report a problem", "gu": "સમસ્યા જણાવો ત્યારે", "hi": "जब आप समस्या बताते हैं" },
+        "text": { "en": "You choose how to send it, such as WhatsApp or email. JK then sees your message and the number or address you sent it from, and uses it only to help you.", "gu": "WhatsApp કે ઇમેઇલ જેવી રીત તમે પસંદ કરો છો. ત્યારે JK ને તમારો મેસેજ અને જે નંબર કે ઇમેઇલથી મોકલો એ દેખાય છે, અને એ ફક્ત તમારી મદદ માટે વપરાય છે.", "hi": "WhatsApp या ईमेल जैसा तरीका आप चुनते हैं। तब JK को आपका मैसेज और जिस नंबर या ईमेल से भेजा वह दिखता है, और वह सिर्फ़ आपकी मदद के लिए इस्तेमाल होता है।" }
+      },
+      {
+        "title": { "en": "Permissions", "gu": "પરવાનગી", "hi": "अनुमतियाँ" },
+        "text": { "en": "Every app's page on this website lists the permissions it asks for and what each one is for. You can turn notifications and app usage off at any time in your phone's settings.", "gu": "આ વેબસાઇટ પર દરેક એપના પેજમાં એ કઈ પરવાનગી માગે છે અને શા માટે એ લખેલું છે. સૂચના અને એપ વપરાશની પરવાનગી ફોનની સેટિંગમાં ગમે ત્યારે બંધ કરી શકાય.", "hi": "इस वेबसाइट पर हर ऐप के पेज में लिखा है कि वह कौन सी अनुमति माँगता है और क्यों। सूचना और ऐप इस्तेमाल की अनुमति फ़ोन की सेटिंग में कभी भी बंद कर सकते हैं।" }
+      },
+      {
+        "title": { "en": "Deleting your data", "gu": "ડેટા કાઢવો", "hi": "अपना डेटा हटाना" },
+        "text": { "en": "Uninstall JK Store and its data on your phone goes with it.", "gu": "JK Store અનઇન્સ્ટોલ કરો એટલે ફોનમાંનો એનો ડેટા પણ જતો રહે છે.", "hi": "JK Store अनइंस्टॉल करते ही फ़ोन में मौजूद उसका डेटा भी हट जाता है।" }
+      },
+      {
+        "title": { "en": "Changes", "gu": "ફેરફાર", "hi": "बदलाव" },
+        "text": { "en": "If this policy changes, the new text and date will be shown here.", "gu": "આ પોલિસી બદલાશે તો નવું લખાણ અને તારીખ અહીં દેખાશે.", "hi": "यह पॉलिसी बदली तो नया लेख और तारीख यहाँ दिखेगी।" }
+      }
+    ]
+  },
+  "terms": {
+    "title": { "en": "Terms and conditions", "gu": "નિયમો અને શરતો", "hi": "नियम और शर्तें" },
+    "lead": { "en": "These are the rules for using JK Store, the apps in it and this website.", "gu": "JK Store, એની એપ અને આ વેબસાઇટ વાપરવાના નિયમો.", "hi": "JK Store, उसके ऐप और इस वेबसाइट के इस्तेमाल के नियम।" },
+    "parts": [
+      {
+        "title": { "en": "What you can do", "gu": "તમે શું કરી શકો", "hi": "आप क्या कर सकते हैं" },
+        "text": { "en": "You can download, install and update JK's apps for your own use. Android asks for your permission before an app is installed.", "gu": "તમે JK ની એપ તમારા વપરાશ માટે ડાઉનલોડ, ઇન્સ્ટોલ અને અપડેટ કરી શકો છો. એપ ઇન્સ્ટોલ થતા પહેલાં Android તમારી પરવાનગી માગે છે.", "hi": "आप JK के ऐप अपने इस्तेमाल के लिए डाउनलोड, इंस्टॉल और अपडेट कर सकते हैं। ऐप इंस्टॉल होने से पहले Android आपसे अनुमति माँगता है।" }
+      },
+      {
+        "title": { "en": "Where apps come from", "gu": "એપ ક્યાંથી લેવી", "hi": "ऐप कहाँ से लें" },
+        "text": { "en": "Get JK's apps from JK Store. A copy from anywhere else may have been changed. JK Car Game opens only when it is installed from JK Store.", "gu": "JK ની એપ JK Store માંથી જ લો. બીજેથી મળેલી નકલ બદલાયેલી હોઈ શકે. JK Car Game JK Store માંથી ઇન્સ્ટોલ કરી હોય તો જ ખૂલે છે.", "hi": "JK के ऐप JK Store से ही लें। कहीं और से मिली कॉपी बदली हुई हो सकती है। JK Car Game तभी खुलती है जब JK Store से इंस्टॉल हो।" }
+      },
+      {
+        "title": { "en": "Fair use", "gu": "સાચો ઉપયોગ", "hi": "सही इस्तेमाल" },
+        "text": { "en": "Do not use JK Store or its apps for anything illegal. Do not change them and pass them on without permission.", "gu": "JK Store કે એની એપનો ગેરકાયદે કામ માટે ઉપયોગ ન કરો. પરવાનગી વગર બદલીને આગળ ન આપો.", "hi": "JK Store या उसके ऐप को गैरकानूनी काम के लिए इस्तेमाल न करें। बिना अनुमति बदलकर आगे न दें।" }
+      },
+      {
+        "title": { "en": "Mobile data", "gu": "મોબાઇલ ડેટા", "hi": "मोबाइल डेटा" },
+        "text": { "en": "Downloads can use your mobile data, and your network may charge for it. JK Store checks for new versions in the background. Auto update runs on Wi-Fi only and can be turned off in Settings.", "gu": "ડાઉનલોડમાં તમારો મોબાઇલ ડેટા વપરાઈ શકે અને નેટવર્ક એનો ચાર્જ લઈ શકે. JK Store બેકગ્રાઉન્ડમાં નવા વર્ઝન તપાસે છે. ઓટો અપડેટ ફક્ત Wi-Fi પર ચાલે છે અને સેટિંગમાં બંધ થઈ શકે છે.", "hi": "डाउनलोड में आपका मोबाइल डेटा लग सकता है और नेटवर्क उसका पैसा ले सकता है। JK Store बैकग्राउंड में नए वर्ज़न देखता है। ऑटो अपडेट सिर्फ़ Wi-Fi पर चलता है और सेटिंग में बंद हो सकता है।" }
+      },
+      {
+        "title": { "en": "Reviews", "gu": "રિવ્યૂ", "hi": "रिव्यू" },
+        "text": { "en": "When reviews open, do not post abuse, spam or anyone's private details. Such reviews can be removed.", "gu": "રિવ્યૂ ચાલુ થાય ત્યારે ગાળ, સ્પામ કે કોઈની અંગત વિગત ન લખો. એવા રિવ્યૂ કાઢી શકાય છે.", "hi": "रिव्यू चालू होने पर गाली, स्पैम या किसी की निजी जानकारी न लिखें। ऐसे रिव्यू हटाए जा सकते हैं।" }
+      },
+      {
+        "title": { "en": "What we promise and what we do not", "gu": "અમારી જવાબદારી", "hi": "हमारी ज़िम्मेदारी" },
+        "text": { "en": "Apps are given as they are. An app can change or stop at any time, and we cannot promise it will work on every phone. Rights the law gives you still apply.", "gu": "એપ જેવી છે તેવી આપવામાં આવે છે. કોઈ એપ ગમે ત્યારે બદલાઈ કે બંધ થઈ શકે, અને દરેક ફોનમાં ચાલશે એવી ખાતરી આપી શકતા નથી. કાયદાએ આપેલા તમારા હક એમના એમ રહે છે.", "hi": "ऐप जैसे हैं वैसे दिए जाते हैं। कोई ऐप कभी भी बदल या बंद हो सकता है, और हर फ़ोन में चलेगा यह वादा हम नहीं कर सकते। कानून से मिले आपके अधिकार बने रहते हैं।" }
+      },
+      {
+        "title": { "en": "Changes", "gu": "ફેરફાર", "hi": "बदलाव" },
+        "text": { "en": "If these terms change, the new text and date will be shown here, and JK Store will ask you to agree again.", "gu": "આ નિયમો બદલાશે તો નવું લખાણ અને તારીખ અહીં દેખાશે, અને JK Store તમને ફરી પૂછશે.", "hi": "ये नियम बदले तो नया लेख और तारीख यहाँ दिखेगी, और JK Store आपसे फिर पूछेगा।" }
+      }
+    ]
+  },
+  "help": {
+    "title": { "en": "Help", "gu": "મદદ", "hi": "मदद" },
+    "lead": { "en": "Tap a question to see the answer.", "gu": "સવાલ દબાવો, જવાબ ખૂલશે.", "hi": "सवाल दबाएँ, जवाब खुलेगा।" },
+    "parts": [
+      {
+        "title": { "en": "How do I install JK Store?", "gu": "JK Store કેવી રીતે ઇન્સ્ટોલ કરવું?", "hi": "JK Store कैसे इंस्टॉल करें?" },
+        "text": { "en": "Tap Download JK Store on the first page. Open the file when it has downloaded. If your phone asks about your browser, tap Allow, then tap Install.", "gu": "પહેલા પેજ પર JK Store ડાઉનલોડ કરો દબાવો. ડાઉનલોડ થાય એટલે ફાઇલ ખોલો. ફોન બ્રાઉઝર વિશે પૂછે તો Allow દબાવો, પછી Install દબાવો.", "hi": "पहले पेज पर JK Store डाउनलोड करें दबाएँ। डाउनलोड होने पर फ़ाइल खोलें। फ़ोन ब्राउज़र के बारे में पूछे तो Allow दबाएँ, फिर Install दबाएँ।" }
+      },
+      {
+        "title": { "en": "Why does my phone show a warning?", "gu": "ફોન ચેતવણી કેમ બતાવે છે?", "hi": "फ़ोन चेतावनी क्यों दिखाता है?" },
+        "text": { "en": "Android shows a warning for any app that does not come from the Play Store. Make sure you downloaded the file from this website. You can also check it with the file checker below. If it does not match, do not install it.", "gu": "Play Store સિવાયની કોઈ પણ એપ માટે Android ચેતવણી બતાવે છે. ફાઇલ આ વેબસાઇટ પરથી જ લીધી છે એ જોઈ લો. નીચેની ફાઇલ તપાસથી પણ જોઈ શકો. મેળ ન ખાય તો ઇન્સ્ટોલ ન કરો.", "hi": "Play Store के बाहर के हर ऐप के लिए Android चेतावनी दिखाता है। देख लें कि फ़ाइल इसी वेबसाइट से ली है। नीचे की फ़ाइल जाँच से भी देख सकते हैं। मेल न खाए तो इंस्टॉल न करें।" }
+      },
+      {
+        "title": { "en": "Which phones does it work on?", "gu": "કયા ફોનમાં ચાલે છે?", "hi": "किन फ़ोन में चलता है?" },
+        "text": { "en": "Android 7 and newer. Each app's page shows the version it needs. It does not work on iPhone.", "gu": "Android 7 અને તેનાથી નવા ફોનમાં. દરેક એપના પેજમાં કયું વર્ઝન જોઈએ એ લખેલું છે. iPhone માં ચાલતું નથી.", "hi": "Android 7 और उससे नए में। हर ऐप के पेज पर लिखा है कि कौन सा वर्ज़न चाहिए। iPhone में नहीं चलता।" }
+      },
+      {
+        "title": { "en": "How do I get updates?", "gu": "અપડેટ કેવી રીતે મળે?", "hi": "अपडेट कैसे मिलते हैं?" },
+        "text": { "en": "JK Store sends a notification when a new version is ready. Open My apps and tap Update. On Wi-Fi it can download updates by itself.", "gu": "નવું વર્ઝન આવે ત્યારે JK Store સૂચના મોકલે છે. મારી એપ ખોલો અને Update દબાવો. Wi-Fi પર એ જાતે પણ ડાઉનલોડ કરી શકે છે.", "hi": "नया वर्ज़न आने पर JK Store सूचना भेजता है। मेरे ऐप खोलें और Update दबाएँ। Wi-Fi पर वह अपने आप भी डाउनलोड कर सकता है।" }
+      },
+      {
+        "title": { "en": "The download stopped. What now?", "gu": "ડાઉનલોડ અટકી ગયું, હવે શું?", "hi": "डाउनलोड रुक गया, अब क्या करें?" },
+        "text": { "en": "Check your internet and tap Install again. If it still stops, clear the cache in JK Store's Settings.", "gu": "ઇન્ટરનેટ તપાસો અને ફરી Install દબાવો. તોય અટકે તો JK Store ની સેટિંગમાં કેશ સાફ કરો.", "hi": "इंटरनेट देखें और फिर Install दबाएँ। फिर भी रुके तो JK Store की सेटिंग में कैश साफ़ करें।" }
+      },
+      {
+        "title": { "en": "It says the app has a different key", "gu": "અલગ કી વાળી ભૂલ આવે છે", "hi": "अलग की वाली गलती आती है" },
+        "text": { "en": "Your phone has a copy of that app from somewhere else. Uninstall it, then install it from JK Store. Uninstalling removes that app's data.", "gu": "તમારા ફોનમાં એ એપની બીજેથી આવેલી નકલ છે. એને અનઇન્સ્ટોલ કરો, પછી JK Store માંથી ઇન્સ્ટોલ કરો. અનઇન્સ્ટોલ કરવાથી એ એપનો ડેટા જતો રહે છે.", "hi": "आपके फ़ोन में उस ऐप की कहीं और से आई कॉपी है। उसे अनइंस्टॉल करें, फिर JK Store से इंस्टॉल करें। अनइंस्टॉल करने से उस ऐप का डेटा हट जाता है।" }
+      },
+      {
+        "title": { "en": "Can I send an app to a friend without internet?", "gu": "ઇન્ટરનેટ વગર દોસ્તને એપ મોકલી શકું?", "hi": "क्या बिना इंटरनेट दोस्त को ऐप भेज सकते हैं?" },
+        "text": { "en": "JK Store 1.0.1 and newer can do this from Send without internet. In 1.0.0, share the app's page or let your friend scan its QR code.", "gu": "JK Store 1.0.1 અને તેનાથી નવા વર્ઝનમાં ઇન્ટરનેટ વગર મોકલો થી થાય છે. 1.0.0 માં એપનું પેજ શેર કરો અથવા દોસ્તને QR કોડ સ્કેન કરવા દો.", "hi": "JK Store 1.0.1 और उससे नए वर्ज़न में बिना इंटरनेट भेजें से हो जाता है। 1.0.0 में ऐप का पेज शेयर करें या दोस्त को QR कोड स्कैन करने दें।" }
+      },
+      {
+        "title": { "en": "How do I report a problem?", "gu": "સમસ્યા કેવી રીતે જણાવવી?", "hi": "समस्या कैसे बताएँ?" },
+        "text": { "en": "Open JK Store, go to Settings, then Help, and tap Report a problem.", "gu": "JK Store ખોલો, સેટિંગમાં જાઓ, પછી મદદ ખોલીને સમસ્યા જણાવો દબાવો.", "hi": "JK Store खोलें, सेटिंग में जाएँ, फिर मदद खोलकर समस्या बताएँ दबाएँ।" }
+      }
+    ]
+  },
+  "permissions": {
+    "INTERNET": { "en": "Uses the internet for downloads and updates", "gu": "ડાઉનલોડ અને અપડેટ માટે ઇન્ટરનેટ વાપરે છે", "hi": "डाउनलोड और अपडेट के लिए इंटरनेट इस्तेमाल करता है" },
+    "ACCESS_NETWORK_STATE": { "en": "Checks whether you are on Wi-Fi or mobile data", "gu": "Wi-Fi છે કે મોબાઇલ ડેટા એ જુએ છે", "hi": "देखता है कि Wi-Fi है या मोबाइल डेटा" },
+    "VIBRATE": { "en": "Vibrates the phone", "gu": "ફોન વાઇબ્રેટ કરે છે", "hi": "फ़ोन वाइब्रेट करता है" },
+    "PACKAGE_USAGE_STATS": { "en": "Sees how JK's apps are used, only if you turn it on", "gu": "JK ની એપનો વપરાશ જુએ છે, તમે ચાલુ કરો તો જ", "hi": "JK के ऐप का इस्तेमाल देखता है, सिर्फ़ आप चालू करें तो" },
+    "POST_NOTIFICATIONS": { "en": "Sends you notifications", "gu": "સૂચના મોકલે છે", "hi": "सूचना भेजता है" },
+    "QUERY_ALL_PACKAGES": { "en": "Sees installed apps, to show Install, Update or Open", "gu": "ઇન્સ્ટોલ થયેલી એપ જુએ છે, Install, Update કે Open બતાવવા", "hi": "इंस्टॉल ऐप देखता है, Install, Update या Open दिखाने के लिए" },
+    "RECEIVE_BOOT_COMPLETED": { "en": "Starts update checks again after a restart", "gu": "ફોન ફરી ચાલુ થાય પછી અપડેટ તપાસ ચાલુ કરે છે", "hi": "फ़ोन दोबारा चालू होने पर अपडेट जाँच फिर शुरू करता है" },
+    "REQUEST_DELETE_PACKAGES": { "en": "Asks Android to uninstall an app when you tap Uninstall", "gu": "તમે Uninstall દબાવો ત્યારે Android ને એપ કાઢવા કહે છે", "hi": "आप Uninstall दबाएँ तो Android से ऐप हटाने को कहता है" },
+    "REQUEST_INSTALL_PACKAGES": { "en": "Asks Android to install an app you chose", "gu": "તમે પસંદ કરેલી એપ ઇન્સ્ટોલ કરવા Android ને કહે છે", "hi": "आपका चुना ऐप इंस्टॉल करने को Android से कहता है" },
+    "UPDATE_PACKAGES_WITHOUT_USER_ACTION": { "en": "Updates its own apps on newer phones without asking each time", "gu": "નવા ફોનમાં દર વખતે પૂછ્યા વગર પોતાની એપ અપડેટ કરે છે", "hi": "नए फ़ोन में हर बार पूछे बिना अपने ऐप अपडेट करता है" },
+    "FOREGROUND_SERVICE": { "en": "Keeps a download going when the app is closed", "gu": "એપ બંધ હોય તોય ડાઉનલોડ ચાલુ રાખે છે", "hi": "ऐप बंद हो तब भी डाउनलोड चालू रखता है" },
+    "FOREGROUND_SERVICE_DATA_SYNC": { "en": "Keeps a download going when the app is closed", "gu": "એપ બંધ હોય તોય ડાઉનલોડ ચાલુ રાખે છે", "hi": "ऐप बंद हो तब भी डाउनलोड चालू रखता है" }
+  },
+  "words": {
+    "updated": { "en": "Last changed on {d}", "gu": "છેલ્લો ફેરફાર {d}", "hi": "आखिरी बदलाव {d}" },
+    "contact": { "en": "Questions about this page", "gu": "આ પેજ વિશે સવાલ", "hi": "इस पेज के बारे में सवाल" },
+    "contactText": { "en": "Open JK Store, go to Settings, then Help, and tap Report a problem.", "gu": "JK Store ખોલો, સેટિંગમાં જાઓ, પછી મદદ ખોલીને સમસ્યા જણાવો દબાવો.", "hi": "JK Store खोलें, सेटिंग में जाएँ, फिर मदद खोलकर समस्या बताएँ दबाएँ।" },
+    "contactMail": { "en": "Write to {e}.", "gu": "{e} પર લખો.", "hi": "{e} पर लिखें।" },
+    "help": { "en": "Help", "gu": "મદદ", "hi": "मदद" },
+    "privacy": { "en": "Privacy", "gu": "પ્રાઇવસી", "hi": "प्राइवेसी" },
+    "terms": { "en": "Terms", "gu": "નિયમો", "hi": "नियम" },
+    "appPage": { "en": "Full details", "gu": "પૂરી વિગત", "hi": "पूरी जानकारी" },
+    "share": { "en": "Share", "gu": "શેર કરો", "hi": "शेयर करें" },
+    "copied": { "en": "Link copied", "gu": "લિંક કોપી થઈ", "hi": "लिंक कॉपी हो गया" },
+    "qr": { "en": "Show QR code", "gu": "QR કોડ બતાવો", "hi": "QR कोड दिखाएँ" },
+    "qrText": { "en": "Let a friend scan this with their phone camera.", "gu": "દોસ્તને ફોનના કેમેરાથી આ સ્કેન કરવા દો.", "hi": "दोस्त को फ़ोन के कैमरे से यह स्कैन करने दें।" },
+    "needs": { "en": "Needs Android {v} or newer", "gu": "Android {v} કે તેનાથી નવું જોઈએ", "hi": "Android {v} या उससे नया चाहिए" },
+    "allows": { "en": "What it asks for", "gu": "કઈ પરવાનગી માગે છે", "hi": "कौन सी अनुमति माँगता है" },
+    "real": { "en": "Check that the file is real", "gu": "ફાઇલ સાચી છે કે નહીં", "hi": "फ़ाइल असली है या नहीं" },
+    "realText": { "en": "Every file has a code called SHA-256. If one letter in the file changes, the code changes. JK Store checks it for you before installing.", "gu": "દરેક ફાઇલનો SHA-256 નામનો કોડ હોય છે. ફાઇલમાં એક અક્ષર પણ બદલાય તો કોડ બદલાઈ જાય. ઇન્સ્ટોલ પહેલાં JK Store આ તપાસે છે.", "hi": "हर फ़ाइल का SHA-256 नाम का कोड होता है। फ़ाइल में एक अक्षर भी बदले तो कोड बदल जाता है। इंस्टॉल से पहले JK Store इसे जाँचता है।" },
+    "pick": { "en": "Choose an APK file", "gu": "APK ફાઇલ પસંદ કરો", "hi": "APK फ़ाइल चुनें" },
+    "pickText": { "en": "Downloaded a file yourself? Choose it here. It is checked on your phone and not uploaded.", "gu": "ફાઇલ જાતે ડાઉનલોડ કરી છે? અહીં પસંદ કરો. તપાસ તમારા ફોનમાં જ થાય છે, અપલોડ થતી નથી.", "hi": "फ़ाइल खुद डाउनलोड की है? यहाँ चुनें। जाँच आपके फ़ोन में ही होती है, अपलोड नहीं होती।" },
+    "checking": { "en": "Checking the file…", "gu": "ફાઇલ તપાસાય છે…", "hi": "फ़ाइल जाँची जा रही है…" },
+    "good": { "en": "This is the real {name} {v}.", "gu": "આ સાચી {name} {v} છે.", "hi": "यह असली {name} {v} है।" },
+    "bad": { "en": "This file does not match any JK app. Do not install it. Download it again from this website.", "gu": "આ ફાઇલ JK ની કોઈ એપ સાથે મેળ ખાતી નથી. ઇન્સ્ટોલ ન કરો. આ વેબસાઇટ પરથી ફરી ડાઉનલોડ કરો.", "hi": "यह फ़ाइल JK के किसी ऐप से मेल नहीं खाती। इंस्टॉल न करें। इस वेबसाइट से फिर डाउनलोड करें।" },
+    "failed": { "en": "The file could not be read. Try again, or install from JK Store, which checks it for you.", "gu": "ફાઇલ વાંચી શકાઈ નહીં. ફરી પ્રયત્ન કરો, અથવા JK Store માંથી ઇન્સ્ટોલ કરો, એ જાતે તપાસે છે.", "hi": "फ़ाइल पढ़ी नहीं जा सकी। फिर कोशिश करें, या JK Store से इंस्टॉल करें, वह खुद जाँचता है।" },
+    "versions": { "en": "All versions", "gu": "બધા વર્ઝન", "hi": "सारे वर्ज़न" },
+    "code": { "en": "SHA-256 code", "gu": "SHA-256 કોડ", "hi": "SHA-256 कोड" },
+    "missing": { "en": "This page is not here", "gu": "આ પેજ અહીં નથી", "hi": "यह पेज यहाँ नहीं है" },
+    "missingText": { "en": "The link may be old, or the app may have been removed.", "gu": "લિંક જૂની હશે, અથવા એપ કાઢી નાખી હશે.", "hi": "लिंक पुराना हो सकता है, या ऐप हटा दिया गया होगा।" },
+    "home": { "en": "Go to the first page", "gu": "પહેલા પેજ પર જાઓ", "hi": "पहले पेज पर जाएँ" },
+    "festivals": { "en": "Coming festivals", "gu": "આવતા તહેવાર", "hi": "आने वाले त्योहार" },
+    "festText": { "en": "JK Store and this website decorate themselves for these.", "gu": "આ દિવસોમાં JK Store અને આ વેબસાઇટ જાતે શણગારાય છે.", "hi": "इन दिनों JK Store और यह वेबसाइट अपने आप सजते हैं।" },
+    "now": { "en": "On now", "gu": "હમણાં ચાલે છે", "hi": "अभी चल रहा है" },
+    "inDays": { "en": "In {n} days", "gu": "{n} દિવસ પછી", "hi": "{n} दिन बाद" },
+    "inDay": { "en": "Tomorrow", "gu": "આવતીકાલે", "hi": "कल" },
+    "soon": { "en": "Coming soon", "gu": "જલદી આવે છે", "hi": "जल्द आ रहा है" },
+    "addHome": { "en": "Add to home screen", "gu": "હોમ સ્ક્રીન પર મૂકો", "hi": "होम स्क्रीन पर लगाएँ" },
+    "search": { "en": "Search apps", "gu": "એપ શોધો", "hi": "ऐप खोजें" },
+    "all": { "en": "All", "gu": "બધી", "hi": "सब" },
+    "nothing": { "en": "No app matches. Try another word.", "gu": "કોઈ એપ મળી નહીં. બીજો શબ્દ લખો.", "hi": "कोई ऐप नहीं मिला। दूसरा शब्द लिखें।" },
+    "trailer": { "en": "Watch the trailer", "gu": "ટ્રેલર જુઓ", "hi": "ट्रेलर देखें" },
+    "worksYes": { "en": "Works on your phone (Android {v})", "gu": "તમારા ફોનમાં ચાલશે (Android {v})", "hi": "आपके फ़ोन में चलेगा (Android {v})" },
+    "worksNo": { "en": "Your phone has Android {v}, which is too old for this app", "gu": "તમારા ફોનમાં Android {v} છે, આ એપ માટે જૂનું છે", "hi": "आपके फ़ोन में Android {v} है, इस ऐप के लिए पुराना है" },
+    "worksOther": { "en": "This app is for Android phones. Open this page on one to install it.", "gu": "આ એપ Android ફોન માટે છે. ઇન્સ્ટોલ કરવા આ પેજ Android ફોનમાં ખોલો.", "hi": "यह ऐप Android फ़ोन के लिए है। इंस्टॉल करने के लिए यह पेज Android फ़ोन में खोलें।" },
+    "card": { "en": "Make a festival card", "gu": "તહેવારનું કાર્ડ બનાવો", "hi": "त्योहार का कार्ड बनाएँ" },
+    "cardText": { "en": "Write your name, choose a festival and send the card to your people.", "gu": "તમારું નામ લખો, તહેવાર પસંદ કરો અને તમારા લોકોને કાર્ડ મોકલો.", "hi": "अपना नाम लिखें, त्योहार चुनें और अपने लोगों को कार्ड भेजें।" },
+    "yourName": { "en": "Your name", "gu": "તમારું નામ", "hi": "आपका नाम" },
+    "festival": { "en": "Festival", "gu": "તહેવાર", "hi": "त्योहार" },
+    "from": { "en": "From {n}", "gu": "{n} તરફથી", "hi": "{n} की ओर से" },
+    "send": { "en": "Send the card", "gu": "કાર્ડ મોકલો", "hi": "कार्ड भेजें" },
+    "save": { "en": "Save the picture", "gu": "ફોટો સેવ કરો", "hi": "तस्वीर सेव करें" },
+    "language": { "en": "Language", "gu": "ભાષા", "hi": "भाषा" },
+    "allApps": { "en": "Every JK app", "gu": "JK ની બધી એપ", "hi": "JK के सारे ऐप" }
+  },
+  "categories": {
+    "Games": { "en": "Games", "gu": "ગેમ", "hi": "गेम" },
+    "Tools": { "en": "Tools", "gu": "ટૂલ્સ", "hi": "टूल्स" }
+  }
+}

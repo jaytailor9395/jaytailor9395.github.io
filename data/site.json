@@ -1,0 +1,259 @@
+{
+  "site": {
+    "name": "JK Store",
+    "title": { "en": "JK Store: every JK app in one shop", "gu": "JK Store: JK ની બધી એપ, એક જ દુકાનમાં", "hi": "JK Store: JK के सारे ऐप, एक ही दुकान में" },
+    "description": { "en": "Install and update every JK app and game from one place. No ads, no login.", "gu": "JK ની બધી એપ અને ગેમ એક જ જગ્યાએથી ઇન્સ્ટોલ અને અપડેટ કરો. જાહેરાત નહીં, લોગિન નહીં.", "hi": "JK के सारे ऐप और गेम एक ही जगह से इंस्टॉल और अपडेट करें। न विज्ञापन, न लॉगिन।" },
+    "address": "https://jaytailor9395.github.io/",
+    "language": "en",
+    "checkEverySeconds": 60,
+    "googleCode": ""
+  },
+
+  "colors": {
+    "red": "#C8321A",
+    "amber": "#F5A524",
+    "teal": "#0E7C86",
+    "navy": "#26324A",
+    "soft": "#FBE6E0",
+    "text": "#1D1917",
+    "paper": "#FFFFFF"
+  },
+
+  "festivals": {
+    "show": true,
+    "daysAround": 5,
+    "words": {
+      "today": { "en": "It's today! Best wishes to all", "gu": "આજે છે! સૌને શુભેચ્છા", "hi": "आज है! सबको शुभकामनाएँ" },
+      "tomorrow": { "en": "It's tomorrow!", "gu": "બસ કાલે જ છે!", "hi": "बस कल है!" },
+      "days": { "en": "{n} days to go", "gu": "{n} દિવસ બાકી", "hi": "{n} दिन बाकी" },
+      "after": { "en": "Best wishes from JK Store", "gu": "JK Store તરફથી શુભેચ્છા", "hi": "JK Store की ओर से शुभकामनाएँ" }
+    },
+    "list": {
+      "newyear": {
+        "name": { "en": "New Year", "gu": "નવું વર્ષ", "hi": "नया साल" },
+        "wish": { "en": "Happy New Year", "gu": "નવા વર્ષની શુભેચ્છા", "hi": "नया साल मुबारक" },
+        "color": "#4A2A8C",
+        "sign": "#1B1446",
+        "dates": ["2027-01-01", "2028-01-01", "2029-01-01", "2030-01-01", "2031-01-01", "2032-01-01"]
+      },
+      "uttarayan": {
+        "name": { "en": "Uttarayan", "gu": "ઉત્તરાયણ", "hi": "उत्तरायण" },
+        "wish": { "en": "Happy Uttarayan", "gu": "શુભ ઉત્તરાયણ", "hi": "शुभ उत्तरायण" },
+        "color": "#1769B5",
+        "sign": "#D9480F",
+        "dates": ["2027-01-14", "2028-01-14", "2029-01-14", "2030-01-14", "2031-01-14"]
+      },
+      "republic": {
+        "name": { "en": "Republic Day", "gu": "પ્રજાસત્તાક દિવસ", "hi": "गणतंत्र दिवस" },
+        "wish": { "en": "Happy Republic Day", "gu": "શુભ પ્રજાસત્તાક દિવસ", "hi": "शुभ गणतंत्र दिवस" },
+        "color": "#1F55A8",
+        "sign": "#0B2A6B",
+        "dates": ["2027-01-26", "2028-01-26", "2029-01-26", "2030-01-26", "2031-01-26"]
+      },
+      "eid": {
+        "name": { "en": "Eid", "gu": "ઈદ", "hi": "ईद" },
+        "wish": { "en": "Eid Mubarak", "gu": "ઈદ મુબારક", "hi": "ईद मुबारक" },
+        "color": "#0E6E68",
+        "sign": "#083F45",
+        "dates": ["2027-03-10", "2028-02-27", "2029-02-15", "2030-02-05", "2031-01-25"]
+      },
+      "shivratri": {
+        "name": { "en": "Mahashivratri", "gu": "મહાશિવરાત્રી", "hi": "महाशिवरात्रि" },
+        "wish": { "en": "Har Har Mahadev", "gu": "હર હર મહાદેવ", "hi": "हर हर महादेव" },
+        "color": "#3A478F",
+        "sign": "#141B4D",
+        "dates": ["2027-03-06", "2028-02-23", "2029-02-11", "2030-03-02", "2031-02-20"]
+      },
+      "holi": {
+        "name": { "en": "Holi", "gu": "હોળી", "hi": "होली" },
+        "wish": { "en": "Happy Holi", "gu": "શુભ હોળી", "hi": "शुभ होली" },
+        "color": "#B52B6C",
+        "sign": "#5B2A86",
+        "dates": ["2027-03-23", "2028-03-11", "2029-03-01", "2030-03-20", "2031-03-09"]
+      },
+      "independence": {
+        "name": { "en": "Independence Day", "gu": "સ્વતંત્રતા દિવસ", "hi": "स्वतंत्रता दिवस" },
+        "wish": { "en": "Happy Independence Day", "gu": "શુભ સ્વતંત્રતા દિવસ", "hi": "शुभ स्वतंत्रता दिवस" },
+        "color": "#1F55A8",
+        "sign": "#0B2A6B",
+        "dates": ["2027-08-15", "2028-08-15", "2029-08-15", "2030-08-15", "2031-08-15"]
+      },
+      "rakhi": {
+        "name": { "en": "Raksha Bandhan", "gu": "રક્ષાબંધન", "hi": "रक्षाबंधन" },
+        "wish": { "en": "Happy Raksha Bandhan", "gu": "શુભ રક્ષાબંધન", "hi": "शुभ रक्षाबंधन" },
+        "color": "#B0303D",
+        "sign": "#6E1420",
+        "dates": ["2027-08-17", "2028-08-05", "2029-08-23", "2030-08-13", "2031-08-02"]
+      },
+      "janmashtami": {
+        "name": { "en": "Janmashtami", "gu": "જન્માષ્ટમી", "hi": "जन्माष्टमी" },
+        "wish": { "en": "Jai Shri Krishna", "gu": "જય શ્રી કૃષ્ણ", "hi": "जय श्री कृष्ण" },
+        "color": "#1C6A9C",
+        "sign": "#0F2F63",
+        "dates": ["2027-08-25", "2028-08-13", "2029-09-01", "2030-08-21", "2031-08-10"]
+      },
+      "ganesh": {
+        "name": { "en": "Ganesh Chaturthi", "gu": "ગણેશ ચતુર્થી", "hi": "गणेश चतुर्थी" },
+        "wish": { "en": "Ganpati Bappa Morya", "gu": "ગણપતિ બાપ્પા મોરયા", "hi": "गणपति बप्पा मोरया" },
+        "color": "#B84D12",
+        "sign": "#8E1F12",
+        "dates": ["2027-09-04", "2028-08-23", "2029-09-11", "2030-09-01", "2031-09-20"]
+      },
+      "navratri": {
+        "name": { "en": "Navratri", "gu": "નવરાત્રી", "hi": "नवरात्रि" },
+        "wish": { "en": "Happy Navratri", "gu": "શુભ નવરાત્રી", "hi": "शुभ नवरात्रि" },
+        "color": "#9A2478",
+        "sign": "#4A1259",
+        "dates": ["2027-09-30 2027-10-08", "2028-09-19 2028-09-26", "2029-10-08 2029-10-15", "2030-09-28 2030-10-05", "2031-10-17 2031-10-24"]
+      },
+      "dussehra": {
+        "name": { "en": "Dussehra", "gu": "દશેરા", "hi": "दशहरा" },
+        "wish": { "en": "Happy Dussehra", "gu": "શુભ દશેરા", "hi": "शुभ दशहरा" },
+        "color": "#A8440F",
+        "sign": "#6E1F0A",
+        "dates": ["2027-10-09", "2028-09-27", "2029-10-16", "2030-10-06", "2031-10-25"]
+      },
+      "diwali": {
+        "name": { "en": "Diwali", "gu": "દિવાળી", "hi": "दिवाली" },
+        "wish": { "en": "Happy Diwali", "gu": "શુભ દિવાળી", "hi": "शुभ दिवाली" },
+        "color": "#6B2148",
+        "sign": "#2A0F3D",
+        "dates": ["2027-10-29 2027-10-30", "2028-10-17 2028-10-18", "2029-11-05 2029-11-06", "2030-10-26 2030-10-27", "2031-11-14 2031-11-15"]
+      },
+      "christmas": {
+        "name": { "en": "Christmas", "gu": "ક્રિસમસ", "hi": "क्रिसमस" },
+        "wish": { "en": "Merry Christmas", "gu": "મેરી ક્રિસમસ", "hi": "मेरी क्रिसमस" },
+        "color": "#1F5277",
+        "sign": "#C62828",
+        "dates": ["2026-12-25", "2027-12-25", "2028-12-25", "2029-12-25", "2030-12-25", "2031-12-25"]
+      }
+    }
+  },
+
+  "menu": {
+    "home": { "en": "Home", "gu": "હોમ", "hi": "होम" },
+    "about": { "en": "About", "gu": "અમારા વિશે", "hi": "हमारे बारे में" },
+    "apps": { "en": "Apps", "gu": "એપ્સ", "hi": "ऐप" },
+    "news": { "en": "News", "gu": "સમાચાર", "hi": "समाचार" },
+    "gallery": { "en": "Gallery", "gu": "ગેલેરી", "hi": "गैलरी" },
+    "contact": { "en": "Install", "gu": "ઇન્સ્ટોલ", "hi": "इंस्टॉल" }
+  },
+
+  "home": {
+    "title": { "en": "Every JK app, in one shop", "gu": "JK ની બધી એપ, એક જ દુકાનમાં", "hi": "JK के सारे ऐप, एक ही दुकान में" },
+    "text": { "en": "Install and update them all from here. No ads, no login.", "gu": "અહીંથી બધી ઇન્સ્ટોલ અને અપડેટ કરો. જાહેરાત નહીં, લોગિન નહીં.", "hi": "यहीं से सब इंस्टॉल और अपडेट करें। न विज्ञापन, न लॉगिन।" },
+    "hint": { "en": "Tap a shape and see it turn", "gu": "કોઈ આકાર દબાવો, એ ફરશે", "hi": "कोई आकार दबाओ, वह घूमेगा" }
+  },
+
+  "about": {
+    "title": { "en": "A small store that checks every file", "gu": "નાનો સ્ટોર, પણ દરેક ફાઇલ તપાસે", "hi": "छोटा स्टोर, पर हर फ़ाइल जाँचता है" },
+    "text": { "en": "JK Store is an Android app that holds all the apps and games made by JK. Every file is checked before it installs.", "gu": "JK Store એ Android એપ છે, જેમાં JK ની બનાવેલી બધી એપ અને ગેમ છે. ઇન્સ્ટોલ થતા પહેલાં દરેક ફાઇલ તપાસાય છે.", "hi": "JK Store एक Android ऐप है, जिसमें JK के बनाए सारे ऐप और गेम हैं। इंस्टॉल होने से पहले हर फ़ाइल जाँची जाती है।" },
+    "points": [
+      {
+        "title": { "en": "Downloads that wait for you", "gu": "ડાઉનલોડ તમારી રાહ જુએ", "hi": "डाउनलोड आपका इंतज़ार करे" },
+        "text": { "en": "Pause one, then carry on from the same place. Small updates fetch only the part that changed.", "gu": "રોકો અને ત્યાંથી જ આગળ વધારો. નાના અપડેટમાં ફક્ત બદલાયેલો ભાગ આવે છે.", "hi": "रोकें और वहीं से आगे बढ़ाएँ। छोटे अपडेट में सिर्फ़ बदला हुआ हिस्सा आता है।" }
+      },
+      {
+        "title": { "en": "Dressed for every festival", "gu": "દરેક તહેવારે નવો શણગાર", "hi": "हर त्योहार पर नई सजावट" },
+        "text": { "en": "The app decorates itself through the year, from Uttarayan to Christmas.", "gu": "ઉત્તરાયણથી ક્રિસમસ સુધી એપ જાતે જ શણગારાય છે.", "hi": "उत्तरायण से क्रिसमस तक ऐप अपने आप सजता है।" }
+      },
+      {
+        "title": { "en": "Four languages", "gu": "ચાર ભાષા", "hi": "चार भाषाएँ" },
+        "text": { "en": "Hinglish, English, Hindi and Gujarati.", "gu": "હિંગ્લિશ, અંગ્રેજી, હિન્દી અને ગુજરાતી.", "hi": "हिंग्लिश, अंग्रेज़ी, हिन्दी और गुजराती।" }
+      }
+    ]
+  },
+
+  "apps": {
+    "title": { "en": "All the apps", "gu": "બધી એપ", "hi": "सारे ऐप" },
+    "list": "https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/store/apps.json",
+    "files": "https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/",
+    "storeApp": "com.jk.store",
+    "directDownload": false,
+    "hide": [],
+    "words": {
+      "com.jk.store": {
+        "summary": { "en": "All JK apps in one place", "gu": "JK ની બધી એપ એક જગ્યાએ", "hi": "JK के सारे ऐप एक जगह" },
+        "description": { "en": "Install and update every JK app and game from one place.\n\nPause a download and carry on from the same spot, or leave it for the night. Every file is checked before it installs.\n\nThere is a daily streak, a scratch card and the JK Catch game too. No ads, no login.", "gu": "JK ની બધી એપ અને ગેમ એક જ જગ્યાએથી ઇન્સ્ટોલ અને અપડેટ કરો.\n\nડાઉનલોડ રોકો અને ત્યાંથી જ આગળ વધારો, અથવા રાત માટે મૂકી દો. ઇન્સ્ટોલ પહેલાં દરેક ફાઇલ તપાસાય છે.\n\nરોજની સ્ટ્રીક, સ્ક્રેચ કાર્ડ અને JK Catch ગેમ પણ છે. જાહેરાત નહીં, લોગિન નહીં.", "hi": "JK के सारे ऐप और गेम एक ही जगह से इंस्टॉल और अपडेट करें।\n\nडाउनलोड रोकें और वहीं से आगे बढ़ाएँ, या रात के लिए छोड़ दें। इंस्टॉल से पहले हर फ़ाइल जाँची जाती है।\n\nरोज़ की स्ट्रीक, स्क्रैच कार्ड और JK Catch गेम भी है। न विज्ञापन, न लॉगिन।" }
+      },
+      "com.jk.cargame": {
+        "summary": { "en": "Drive in the real streets of Surat", "gu": "સુરતના સાચા રસ્તા પર ગાડી ચલાવો", "hi": "सूरत की असली सड़कों पर गाड़ी चलाओ" }
+      },
+      "com.jk.ludo": {
+        "summary": { "en": "Classic Ludo with friends or a smart computer", "gu": "દોસ્તો સાથે કે હોશિયાર કમ્પ્યુટર સામે અસલ લૂડો", "hi": "दोस्तों के साथ या होशियार कंप्यूटर के सामने असली लूडो" },
+        "description": { "en": "Classic Ludo with the original rules, on one phone or in a room with friends.\n\nPlay against the computer at Easy, Hard or Master level. The dice are the same for everyone.\n\nFor each colour choose a player, a computer or an empty seat. Create a room and send the 6 digit code to play on your own phones.\n\nCustom mode has 24 rules you can turn on, with two dice, teams, timed games and magic squares. Every game saves by itself.\n\n22 festival themes, own music and sounds. English and Gujarati. No ads, no login.", "gu": "અસલ નિયમોવાળું લૂડો, એક જ ફોન પર કે રૂમ બનાવીને દોસ્તો સાથે.\n\nકમ્પ્યુટર સામે સહેલું, અઘરું કે માસ્ટર લેવલ પર રમો. પાસો બધા માટે સરખો છે.\n\nદરેક રંગ માટે ખેલાડી, કમ્પ્યુટર કે ખાલી જગ્યા પસંદ કરો. રૂમ બનાવો, 6 આંકડાનો કોડ મોકલો અને પોતપોતાના ફોન પર રમો.\n\nકસ્ટમ મોડમાં 24 નિયમ ચાલુ કે બંધ કરી શકાય: બે પાસા, ટીમ, સમયવાળી ગેમ અને જાદુઈ ખાના પણ. દરેક ગેમ આપોઆપ સેવ થાય છે.\n\n22 તહેવારની થીમ, પોતાનું સંગીત અને અવાજ. અંગ્રેજી અને ગુજરાતી. જાહેરાત નહીં, લોગિન નહીં.", "hi": "असली नियमों वाला लूडो, एक ही फ़ोन पर या रूम बनाकर दोस्तों के साथ।\n\nकंप्यूटर के सामने आसान, मुश्किल या मास्टर लेवल पर खेलो। पासा सबके लिए एक जैसा है।\n\nहर रंग के लिए खिलाड़ी, कंप्यूटर या खाली जगह चुनो। रूम बनाओ, 6 अंकों का कोड भेजो और अपने-अपने फ़ोन पर खेलो।\n\nकस्टम मोड में 24 नियम चालू या बंद कर सकते हो: दो पासे, टीम, समय वाला खेल और जादुई खाने भी। हर गेम अपने आप सेव होता है।\n\n22 त्योहारों की थीम, अपना संगीत और आवाज़ें। अंग्रेज़ी और गुजराती। न विज्ञापन, न लॉगिन।" }
+      },
+      "com.jk.calculator": {
+        "summary": { "en": "100 calculators in one app: loan, GST, tax, tailoring and more", "gu": "એક એપમાં 100 કેલ્ક્યુલેટર: લોન, GST, ટેક્સ, સિલાઈ અને બીજું ઘણું", "hi": "एक ऐप में 100 कैलकुलेटर: लोन, GST, टैक्स, सिलाई और भी बहुत कुछ" }
+      }
+    },
+    "search": true,
+    "look": {
+      "com.jk.calculator": "navy",
+      "com.jk.cargame": "amber",
+      "com.jk.ludo": "teal",
+      "com.jk.store": "red"
+    }
+  },
+
+  "soon": [],
+
+  "news": {
+    "title": { "en": "What's new", "gu": "નવું શું છે", "hi": "नया क्या है" },
+    "fromApps": true,
+    "empty": { "en": "Nothing new right now.", "gu": "હમણાં કંઈ નવું નથી.", "hi": "अभी कुछ नया नहीं है।" },
+    "items": [
+      {
+        "title": { "en": "JK Store has a website", "gu": "JK Store ની વેબસાઇટ આવી ગઈ", "hi": "JK Store की वेबसाइट आ गई" },
+        "text": { "en": "New apps and versions show up here on their own.", "gu": "નવી એપ અને નવા વર્ઝન અહીં જાતે જ દેખાશે.", "hi": "नए ऐप और नए वर्ज़न यहाँ अपने आप दिखेंगे।" },
+        "start": "2026-12-25",
+        "end": "2027-01-31"
+      }
+    ]
+  },
+
+  "gallery": {
+    "title": { "en": "A look inside", "gu": "અંદરની ઝલક", "hi": "अंदर की झलक" },
+    "fromApps": false,
+    "photos": []
+  },
+
+  "contact": {
+    "title": { "en": "Get JK Store", "gu": "JK Store મેળવો", "hi": "JK Store पाएँ" },
+    "text": { "en": "JK Store runs on Android 7 and newer.", "gu": "JK Store Android 7 અને તેનાથી નવા ફોનમાં ચાલે છે.", "hi": "JK Store Android 7 और उससे नए फ़ोन में चलता है।" },
+    "steps": [
+      { "en": "Download the JK Store file.", "gu": "JK Store ની ફાઇલ ડાઉનલોડ કરો.", "hi": "JK Store की फ़ाइल डाउनलोड करें।" },
+      { "en": "Open it. If the phone asks about your browser, tap Allow.", "gu": "ફાઇલ ખોલો. ફોન બ્રાઉઝર વિશે પૂછે તો Allow દબાવો.", "hi": "फ़ाइल खोलें। फ़ोन ब्राउज़र के बारे में पूछे तो Allow दबाएँ।" },
+      { "en": "Tap Install. Every JK app is inside.", "gu": "Install દબાવો. JK ની બધી એપ અંદર છે.", "hi": "Install दबाएँ। JK के सारे ऐप अंदर हैं।" }
+    ],
+    "whatsapp": "",
+    "email": "",
+    "links": []
+  },
+
+  "footer": {
+    "madeIn": { "en": "Made in India", "gu": "ભારતમાં બનેલું", "hi": "भारत में बना" },
+    "credits": { "en": "Shapes and festival pictures drawn in code. QR codes by qrcode-generator (MIT). Baloo Bhai 2 and Baloo 2 by Ek Type (OFL).", "gu": "આકાર અને તહેવારનાં ચિત્રો કોડથી બનાવેલાં છે. QR: qrcode-generator (MIT). ફોન્ટ: Baloo Bhai 2 અને Baloo 2, Ek Type (OFL).", "hi": "आकार और त्योहार की तस्वीरें कोड से बनी हैं। QR: qrcode-generator (MIT)। फ़ॉन्ट: Baloo Bhai 2 और Baloo 2, Ek Type (OFL)।" }
+  },
+
+  "words": {
+    "menu": { "en": "Menu", "gu": "મેનુ", "hi": "मेन्यू" },
+    "close": { "en": "Close", "gu": "બંધ કરો", "hi": "बंद करें" },
+    "skip": { "en": "Skip to content", "gu": "સીધા લખાણ પર જાઓ", "hi": "सीधे लेख पर जाएँ" },
+    "download": { "en": "Download {name}", "gu": "{name} ડાઉનલોડ કરો", "hi": "{name} डाउनलोड करें" },
+    "getInStore": { "en": "Get it in JK Store", "gu": "JK Store માંથી મેળવો", "hi": "JK Store से लें" },
+    "version": { "en": "Version {v}", "gu": "વર્ઝન {v}", "hi": "वर्ज़न {v}" },
+    "downloads": { "en": "{n} downloads", "gu": "{n} ડાઉનલોડ", "hi": "{n} डाउनलोड" },
+    "size": { "en": "{n} MB", "gu": "{n} MB", "hi": "{n} MB" },
+    "more": { "en": "About this app", "gu": "આ એપ વિશે", "hi": "इस ऐप के बारे में" },
+    "whatsNew": { "en": "What's new in {v}", "gu": "{v} માં નવું શું છે", "hi": "{v} में नया क्या है" },
+    "newVersion": { "en": "{name} {v} is out", "gu": "{name} {v} આવી ગયું", "hi": "{name} {v} आ गया" },
+    "noApps": { "en": "The app list did not load. It will show here when the internet is back.", "gu": "એપની યાદી આવી નથી. ઇન્ટરનેટ આવશે એટલે અહીં દેખાશે.", "hi": "ऐप की सूची नहीं आई। इंटरनेट आते ही यहाँ दिखेगी।" },
+    "justNow": { "en": "Updated just now", "gu": "હમણાં જ અપડેટ થયું", "hi": "अभी-अभी अपडेट हुआ" },
+    "minutes": { "en": "Updated {n} minutes ago", "gu": "{n} મિનિટ પહેલાં અપડેટ", "hi": "{n} मिनट पहले अपडेट" },
+    "hours": { "en": "Updated {n} hours ago", "gu": "{n} કલાક પહેલાં અપડેટ", "hi": "{n} घंटे पहले अपडेट" },
+    "days": { "en": "Updated {n} days ago", "gu": "{n} દિવસ પહેલાં અપડેટ", "hi": "{n} दिन पहले अपडेट" },
+    "offline": { "en": "No internet, showing the last saved copy", "gu": "ઇન્ટરનેટ નથી, છેલ્લી સાચવેલી માહિતી", "hi": "इंटरनेट नहीं है, पिछली सहेजी जानकारी" },
+    "photo": { "en": "Screen from {name}", "gu": "{name} નો સ્ક્રીનશોટ", "hi": "{name} का स्क्रीनशॉट" }
+  }
+}
