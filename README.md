@@ -98,6 +98,10 @@ https://jaytailor9395.github.io/card/ par loko naam lakhi ne card banave ane mok
 
 JK-Store repo ma `store/<package>/trailer.mp4` muko, athva `info.json` ma `"video": "https://..."` (YouTube) lakho. App page par jate dekhase.
 
+### Volleyball no room
+
+https://jaytailor9395.github.io/vb/?r=ABCDE jevi link JK Volleyball game WhatsApp par moke che. Ena par adta e room game ma khule che. Game na hoy to page par code ane rit dekhay che. Page `vb` folder ma che. JK Store ma navi game (0.4.1 ke navi) ave etle page par store ni link jate avi jase.
+
 ### APK sachi che ke nahi
 
 https://jaytailor9395.github.io/check/ link mokalo. Tya APK file ke download link banne check thay che. Lakhan `data/pages.json` ma `words` > `checkTitle`, `checkLead` vagere ma che.
