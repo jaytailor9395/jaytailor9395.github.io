@@ -5,15 +5,15 @@
   const code = (q.get(key) || '').trim().toUpperCase(), ok = (kind === 'room' ? /^[A-HJ-NP-Z2-9]{5}$/ : /^[A-HJ-NP-Z2-9]{10}$/).test(code), l = ['hi', 'en'].includes(q.get('l')) ? q.get('l') : 'gu', hi = l === 'hi', en = l === 'en', missing = q.get('n') === '1';
   const T = en ? {
     h: 'Come and play in my room', bad: 'This link is not complete', go: 'Open the room', cp: 'Copy the code', done: 'Copied', ht: 'If the game does not open',
-    steps: ['Install JK Volleyball 0.4 or newer.', 'Open the game and tap Room.', 'Put in this code and join.'],
+    steps: ['Install JK Volleyball 0.7 or newer.', 'Open the game and tap Room.', 'Put in this code and join.'],
     ask: 'No game on your phone? Get it from the friend who called you.', store: 'Get the game from JK Store', phone: 'This game runs on Android phones only.', again: 'Ask your friend to send the link again.'
   } : hi ? {
     h: 'रूम में खेलने आओ', bad: 'लिंक अधूरी है', go: 'रूम खोलो', cp: 'कोड कॉपी करो', done: 'कॉपी हो गया', ht: 'गेम न खुले तो',
-    steps: ['फ़ोन में JK Volleyball 0.4 या उससे नया डालो।', 'गेम खोलो और रूम दबाओ।', 'यह कोड डालकर जुड़ो।'],
+    steps: ['फ़ोन में JK Volleyball 0.7 या उससे नया डालो।', 'गेम खोलो और रूम दबाओ।', 'यह कोड डालकर जुड़ो।'],
     ask: 'गेम फ़ोन में नहीं है? जिसने बुलाया उससे लो।', store: 'JK Store से गेम लो', phone: 'यह गेम सिर्फ़ Android फ़ोन पर चलती है।', again: 'जिसने बुलाया उससे लिंक फिर से मँगवाओ।'
   } : {
     h: 'રૂમ માં રમવા આવો', bad: 'લિંક અધૂરી છે', go: 'રૂમ ખોલો', cp: 'કોડ કોપી કરો', done: 'કોપી થઈ ગયો', ht: 'ગેમ ન ખૂલે તો',
-    steps: ['ફોન માં JK Volleyball 0.4 કે એનાથી નવી નાખો.', 'ગેમ ખોલો અને રૂમ દબાવો.', 'આ કોડ નાખી ને જોડાઓ.'],
+    steps: ['ફોન માં JK Volleyball 0.7 કે એનાથી નવી નાખો.', 'ગેમ ખોલો અને રૂમ દબાવો.', 'આ કોડ નાખી ને જોડાઓ.'],
     ask: 'ગેમ ફોન માં નથી? જેણે બોલાવ્યા એની પાસેથી લો.', store: 'JK Store માંથી ગેમ લો', phone: 'આ ગેમ ખાલી Android ફોન પર ચાલે છે.', again: 'જેણે બોલાવ્યા એની પાસે લિંક ફરી મંગાવો.'
   };
   if (kind !== 'room') Object.assign(T, en ? {
@@ -47,7 +47,7 @@
   // once the new game is in JK Store this line turns into a link by itself
   fetch('https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/store/apps.json', { cache: 'no-cache' }).then(r => r.json()).then(d => {
     const a = (Array.isArray(d) ? d : d.apps || []).find(x => x.package === 'com.jk.volleyball');
-    if (a && Number(a.versionCode) >= (kind === 'room' ? 40 : 50)) { const l = document.createElement('a'); l.href = '../app/com.jk.volleyball/'; l.textContent = T.store; $('get').replaceChildren(l); }
+    if (a && Number(a.versionCode) >= (kind === 'room' ? 70 : 50)) { const l = document.createElement('a'); l.href = '../app/com.jk.volleyball/'; l.textContent = T.store; $('get').replaceChildren(l); }
   }).catch(() => {});
   if (missing) { $('help').classList.add('hot'); return; }
   let first = true; try { first = !sessionStorage.getItem('vb' + code); sessionStorage.setItem('vb' + code, '1'); } catch {}
