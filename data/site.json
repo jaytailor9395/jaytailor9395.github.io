@@ -228,7 +228,9 @@
     ],
     "whatsapp": "",
     "email": "",
-    "links": []
+    "links": [
+      { "name": "Updates & patches", "link": "https://jaytailor9395.github.io/history/" }
+    ]
   },
 
   "footer": {

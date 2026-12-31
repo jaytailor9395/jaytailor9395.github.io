@@ -1,7 +1,8 @@
-// JK Volleyball invitation: https://jaytailor9395.github.io/vb/?r=ABCDE opens that room in the game
+// JK Volleyball invitations: ?r=ABCDE opens that room in the game, ?c=ABCDEFGHJK a clan, ?f=ABCDEFGHJK a friend
 (() => {
   const q = new URLSearchParams(location.search), $ = i => document.getElementById(i);
-  const code = (q.get('r') || '').trim().toUpperCase(), ok = /^[A-HJ-NP-Z2-9]{5}$/.test(code), hi = q.get('l') === 'hi', missing = q.get('n') === '1';
+  const kind = q.get('c') ? 'clan' : q.get('f') ? 'friend' : 'room', key = { room: 'r', clan: 'c', friend: 'f' }[kind];
+  const code = (q.get(key) || '').trim().toUpperCase(), ok = (kind === 'room' ? /^[A-HJ-NP-Z2-9]{5}$/ : /^[A-HJ-NP-Z2-9]{10}$/).test(code), hi = q.get('l') === 'hi', missing = q.get('n') === '1';
   const T = hi ? {
     h: 'रूम में खेलने आओ', bad: 'लिंक अधूरी है', go: 'रूम खोलो', cp: 'कोड कॉपी करो', done: 'कॉपी हो गया', ht: 'गेम न खुले तो',
     steps: ['फ़ोन में JK Volleyball 0.4 या उससे नया डालो।', 'गेम खोलो और रूम दबाओ।', 'यह कोड डालकर जुड़ो।'],
@@ -11,10 +12,18 @@
     steps: ['ફોન માં JK Volleyball 0.4 કે એનાથી નવી નાખો.', 'ગેમ ખોલો અને રૂમ દબાવો.', 'આ કોડ નાખી ને જોડાઓ.'],
     ask: 'ગેમ ફોન માં નથી? જેણે બોલાવ્યા એની પાસેથી લો.', store: 'JK Store માંથી ગેમ લો', phone: 'આ ગેમ ખાલી Android ફોન પર ચાલે છે.', again: 'જેણે બોલાવ્યા એની પાસે લિંક ફરી મંગાવો.'
   };
+  if (kind !== 'room') Object.assign(T, hi ? {
+    h: kind === 'clan' ? 'क्लान में आओ' : 'दोस्त बनाओ', go: kind === 'clan' ? 'क्लान खोलो' : 'दोस्त जोड़ो',
+    steps: ['फ़ोन में JK Volleyball 0.5 या उससे नया डालो।', kind === 'clan' ? 'गेम में क्लान, दोस्त दबाओ।' : 'गेम में क्लान, दोस्त दबाओ, फिर दोस्त।', 'यह कोड डालो।']
+  } : {
+    h: kind === 'clan' ? 'ક્લાન માં આવો' : 'મિત્ર બનાવો', go: kind === 'clan' ? 'ક્લાન ખોલો' : 'મિત્ર ઉમેરો',
+    steps: ['ફોન માં JK Volleyball 0.5 કે એનાથી નવી નાખો.', kind === 'clan' ? 'ગેમ માં ક્લાન, મિત્રો દબાવો.' : 'ગેમ માં ક્લાન, મિત્રો દબાવો, પછી મિત્રો.', 'આ કોડ નાખો.']
+  });
   document.documentElement.lang = hi ? 'hi' : 'gu';
   for (const e of ['contextmenu', 'dragstart']) addEventListener(e, x => x.preventDefault(), true);
   $('h').textContent = ok ? T.h : T.bad; $('ht').textContent = T.ht;
   if (!ok) { $('hl').remove(); $('ht').textContent = T.again; return; }
+  if (code.length > 5) $('code').classList.add('ten');
   for (const c of code) { const b = document.createElement('b'); b.textContent = c; $('code').append(b); }
   $('code').hidden = false; $('code').setAttribute('aria-label', code);
   for (const s of T.steps) { const l = document.createElement('li'); l.textContent = s; $('hl').append(l); }
@@ -25,13 +34,13 @@
   };
   $('get').hidden = false; $('get').textContent = T.ask;
   if (!/android/i.test(navigator.userAgent)) { $('ht').textContent = T.phone; return; }
-  const back = `${location.origin}${location.pathname}?r=${code}${hi ? '&l=hi' : ''}&n=1`;
-  const open = `intent://room/${code}#Intent;scheme=jkvb;S.browser_fallback_url=${encodeURIComponent(back)};end`;
+  const back = `${location.origin}${location.pathname}?${key}=${code}${hi ? '&l=hi' : ''}&n=1`;
+  const open = `intent://${kind}/${code}#Intent;scheme=jkvb;S.browser_fallback_url=${encodeURIComponent(back)};end`;
   $('go').textContent = T.go; $('go').href = open; $('go').hidden = false;
   // once the new game is in JK Store this line turns into a link by itself
   fetch('https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/store/apps.json', { cache: 'no-cache' }).then(r => r.json()).then(d => {
     const a = (Array.isArray(d) ? d : d.apps || []).find(x => x.package === 'com.jk.volleyball');
-    if (a && Number(a.versionCode) >= 40) { const l = document.createElement('a'); l.href = '../app/com.jk.volleyball/'; l.textContent = T.store; $('get').replaceChildren(l); }
+    if (a && Number(a.versionCode) >= (kind === 'room' ? 40 : 50)) { const l = document.createElement('a'); l.href = '../app/com.jk.volleyball/'; l.textContent = T.store; $('get').replaceChildren(l); }
   }).catch(() => {});
   if (missing) { $('help').classList.add('hot'); return; }
   let first = true; try { first = !sessionStorage.getItem('vb' + code); sessionStorage.setItem('vb' + code, '1'); } catch {}

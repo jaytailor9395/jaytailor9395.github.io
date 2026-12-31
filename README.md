@@ -98,9 +98,16 @@ https://jaytailor9395.github.io/card/ par loko naam lakhi ne card banave ane mok
 
 JK-Store repo ma `store/<package>/trailer.mp4` muko, athva `info.json` ma `"video": "https://..."` (YouTube) lakho. App page par jate dekhase.
 
-### Volleyball no room
+### Update ane patch ni history
 
-https://jaytailor9395.github.io/vb/?r=ABCDE jevi link JK Volleyball game WhatsApp par moke che. Ena par adta e room game ma khule che. Game na hoy to page par code ane rit dekhay che. Page `vb` folder ma che. JK Store ma navi game (0.4 ke navi) ave etle page par store ni link jate avi jase.
+https://jaytailor9395.github.io/history/ par darek app na **Update** (navu version) ane **Patch** (nano sudharo, version e j) be alag yaadi ma dekhay che. Kai karvanu nathi: JK Store ni yaadi (`store/apps.json`) mathi jate ave che.
+
+- Khali patch batavva: `?t=patch`. Khali ek app: `?a=com.jk.ludo`.
+- Page `history` folder ma che. Eni link `site.json` na `contact` > `links` ma ane darek pana ni niche (`tools/page.template.html`) che.
+
+### Volleyball na aamantran
+
+`vb` page: `?r=ABCDE` room, `?c=ABCDEFGHJK` clan, `?f=ABCDEFGHJK` mitra. JK Volleyball game WhatsApp par aa link moke che, adta e game khule che. Game na hoy to page par code ane rit dekhay che. JK Store ma game ave etle page par store ni link jate avi jase.
 
 ### APK sachi che ke nahi
 

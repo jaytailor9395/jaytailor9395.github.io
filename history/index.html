@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="gu">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' https://raw.githubusercontent.com; connect-src https://raw.githubusercontent.com; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Updates and patches | JK Store</title>
+<meta name="description" content="Every JK app: new versions in one list, small patches in another.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="canonical" href="https://jaytailor9395.github.io/history/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JK Store">
+<meta property="og:title" content="Updates and patches | JK Store">
+<meta property="og:description" content="Every JK app: new versions in one list, small patches in another.">
+<meta property="og:url" content="https://jaytailor9395.github.io/history/">
+<meta property="og:image" content="https://jaytailor9395.github.io/images/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../images/icon-192.png" type="image/png">
+<link rel="stylesheet" href="../css/style.css">
+<style>
+body{padding:0;min-height:100dvh}
+.hs{--on:var(--red);--tint:var(--soft);max-width:680px;margin:0 auto;padding:max(14px,env(safe-area-inset-top)) var(--pad) calc(32px + env(safe-area-inset-bottom));display:grid;gap:16px}
+.hs.patch{--on:var(--teal);--tint:#dff1f1}
+.hs .top{display:flex;align-items:center;gap:10px;justify-content:space-between}
+.hs .home{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;text-decoration:none;min-height:44px}
+.hs .home img{width:32px;height:32px;border-radius:9px}
+.hs select{font:inherit;font-weight:700;font-size:15px;border:0;background:none;color:inherit;min-height:44px}
+.hs h1{font-size:clamp(32px,9vw,46px);line-height:1.15;letter-spacing:0}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--surface);border-radius:20px;padding:6px;position:sticky;top:8px;z-index:2}
+.seg button{font:inherit;font-weight:800;font-size:18px;border:0;border-radius:15px;min-height:54px;background:none;color:#5b534e;cursor:pointer}
+.seg button[aria-selected=true]{background:var(--on);color:#fff}
+.why{font-size:16px;color:#5b534e;line-height:1.4}
+.apps{display:flex;gap:8px;overflow-x:auto;margin-inline:calc(var(--pad)*-1);padding-inline:var(--pad);scrollbar-width:none}
+.apps button{flex:none;display:flex;align-items:center;gap:8px;font:inherit;font-weight:700;font-size:15px;border:0;border-radius:14px;min-height:46px;padding:6px 14px 6px 8px;background:var(--surface);color:var(--text);cursor:pointer}
+.apps button:first-child{padding-left:14px}
+.apps button[aria-pressed=true]{background:var(--tint);color:var(--on)}
+.apps img{width:32px;height:32px;border-radius:9px}
+.list{display:grid;gap:12px;list-style:none;padding:0}
+.list li.it{background:var(--surface);border-radius:20px;padding:16px;display:grid;grid-template-columns:48px 1fr;gap:4px 14px;border-left:5px solid var(--on)}
+.it>img{width:48px;height:48px;border-radius:13px;grid-row:1/3}
+.it h2{font-size:20px;letter-spacing:0;line-height:1.25}
+.it .v{font-weight:800;color:var(--on)}
+.it p{font-size:15px;color:#5b534e}
+.it ul{grid-column:1/3;padding:8px 0 0 20px;display:grid;gap:4px;font-size:16px;line-height:1.4}
+.it details{grid-column:1/3}
+.it summary{font-weight:700;min-height:40px;display:flex;align-items:center;cursor:pointer;color:var(--on)}
+.none{background:var(--surface);border-radius:20px;padding:26px 18px;text-align:center;color:#5b534e}
+.soon{font-size:13px;font-weight:800;background:var(--amber);color:var(--text);border-radius:8px;padding:2px 8px;margin-left:8px;white-space:nowrap}
+@media(hover:hover){.apps button:hover,.seg button:not([aria-selected=true]):hover{filter:brightness(.96)}}
+</style>
+<script src="history.js" defer></script>
+</head>
+<body>
+<main class="hs" id="m">
+<div class="top"><a class="home" href="../"><img src="../images/icon-192.png" alt="" width="32" height="32">JK Store</a><select id="lang" aria-label="Language"><option value="en">English</option><option value="gu">ગુજરાતી</option><option value="hi">हिन्दी</option></select></div>
+<h1 id="h">Updates and patches</h1>
+<div class="seg" role="tablist"><button id="t0" type="button" role="tab" aria-selected="true">Updates</button><button id="t1" type="button" role="tab" aria-selected="false">Patches</button></div>
+<p class="why" id="why"></p>
+<div class="apps" id="apps"></div>
+<ul class="list" id="list"></ul>
+<noscript>JavaScript on karo.</noscript>
+</main>
+</body>
+</html>
