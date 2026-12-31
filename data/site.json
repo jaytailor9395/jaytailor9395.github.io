@@ -196,7 +196,12 @@
     }
   },
 
-  "soon": [],
+  "soon": [
+    {
+      "name": { "en": "JK Volleyball", "gu": "JK Volleyball", "hi": "JK Volleyball" },
+      "text": { "en": "6 against 6 in the common plot of Govind Park, Utran. Rooms with friends, clans and slow-motion replays.", "gu": "ગોવિંદ પાર્ક, ઉત્રાણના મેદાનમાં ૬ સામે ૬. મિત્રો સાથે રૂમ, ક્લાન અને ધીમા રીપ્લે.", "hi": "गोविंद पार्क, उत्राण के मैदान में 6 बनाम 6। दोस्तों के साथ रूम, क्लान और धीमे रीप्ले।" }
+    }
+  ],
 
   "news": {
     "title": { "en": "What's new", "gu": "નવું શું છે", "hi": "नया क्या है" },
