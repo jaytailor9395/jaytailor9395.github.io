@@ -100,7 +100,7 @@ JK-Store repo ma `store/<package>/trailer.mp4` muko, athva `info.json` ma `"vide
 
 ### Volleyball no room
 
-https://jaytailor9395.github.io/vb/?r=ABCDE jevi link JK Volleyball game WhatsApp par moke che. Ena par adta e room game ma khule che. Game na hoy to page par code ane rit dekhay che. Page `vb` folder ma che. JK Store ma navi game (0.4.1 ke navi) ave etle page par store ni link jate avi jase.
+https://jaytailor9395.github.io/vb/?r=ABCDE jevi link JK Volleyball game WhatsApp par moke che. Ena par adta e room game ma khule che. Game na hoy to page par code ane rit dekhay che. Page `vb` folder ma che. JK Store ma navi game (0.4 ke navi) ave etle page par store ni link jate avi jase.
 
 ### APK sachi che ke nahi
 

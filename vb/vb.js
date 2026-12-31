@@ -4,11 +4,11 @@
   const code = (q.get('r') || '').trim().toUpperCase(), ok = /^[A-HJ-NP-Z2-9]{5}$/.test(code), hi = q.get('l') === 'hi', missing = q.get('n') === '1';
   const T = hi ? {
     h: 'रूम में खेलने आओ', bad: 'लिंक अधूरी है', go: 'रूम खोलो', cp: 'कोड कॉपी करो', done: 'कॉपी हो गया', ht: 'गेम न खुले तो',
-    steps: ['फ़ोन में JK Volleyball 0.4.1 या उससे नया डालो।', 'गेम खोलो और रूम दबाओ।', 'यह कोड डालकर जुड़ो।'],
+    steps: ['फ़ोन में JK Volleyball 0.4 या उससे नया डालो।', 'गेम खोलो और रूम दबाओ।', 'यह कोड डालकर जुड़ो।'],
     ask: 'गेम फ़ोन में नहीं है? जिसने बुलाया उससे लो।', store: 'JK Store से गेम लो', phone: 'यह गेम सिर्फ़ Android फ़ोन पर चलती है।', again: 'जिसने बुलाया उससे लिंक फिर से मँगवाओ।'
   } : {
     h: 'રૂમ માં રમવા આવો', bad: 'લિંક અધૂરી છે', go: 'રૂમ ખોલો', cp: 'કોડ કોપી કરો', done: 'કોપી થઈ ગયો', ht: 'ગેમ ન ખૂલે તો',
-    steps: ['ફોન માં JK Volleyball 0.4.1 કે એનાથી નવી નાખો.', 'ગેમ ખોલો અને રૂમ દબાવો.', 'આ કોડ નાખી ને જોડાઓ.'],
+    steps: ['ફોન માં JK Volleyball 0.4 કે એનાથી નવી નાખો.', 'ગેમ ખોલો અને રૂમ દબાવો.', 'આ કોડ નાખી ને જોડાઓ.'],
     ask: 'ગેમ ફોન માં નથી? જેણે બોલાવ્યા એની પાસેથી લો.', store: 'JK Store માંથી ગેમ લો', phone: 'આ ગેમ ખાલી Android ફોન પર ચાલે છે.', again: 'જેણે બોલાવ્યા એની પાસે લિંક ફરી મંગાવો.'
   };
   document.documentElement.lang = hi ? 'hi' : 'gu';
@@ -31,7 +31,7 @@
   // once the new game is in JK Store this line turns into a link by itself
   fetch('https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/store/apps.json', { cache: 'no-cache' }).then(r => r.json()).then(d => {
     const a = (Array.isArray(d) ? d : d.apps || []).find(x => x.package === 'com.jk.volleyball');
-    if (a && Number(a.versionCode) >= 41) { const l = document.createElement('a'); l.href = '../app/com.jk.volleyball/'; l.textContent = T.store; $('get').replaceChildren(l); }
+    if (a && Number(a.versionCode) >= 40) { const l = document.createElement('a'); l.href = '../app/com.jk.volleyball/'; l.textContent = T.store; $('get').replaceChildren(l); }
   }).catch(() => {});
   if (missing) { $('help').classList.add('hot'); return; }
   let first = true; try { first = !sessionStorage.getItem('vb' + code); sessionStorage.setItem('vb' + code, '1'); } catch {}
