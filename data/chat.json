@@ -6,6 +6,10 @@
       "open": "Is my APK real?"
     },
     {
+      "title": {"en": "Which game should I play?", "gu": "કઈ ગેમ રમું?", "hi": "कौन सा गेम खेलूँ?"},
+      "play": true
+    },
+    {
       "title": {"en": "Install JK Store", "gu": "JK Store ઇન્સ્ટોલ કરવું", "hi": "JK Store इंस्टॉल करना"},
       "ask": ["How do I install JK Store?", "Which phones does it work on?", "Where is the file I downloaded?", "The Install button does not work, or it asks for permission", "Do I need to download every game from the website?", "Is it free?"]
     },
@@ -35,6 +39,41 @@
       "ask": ["What is new?", "How do I make a festival card?", "Which languages are there?"]
     }
   ],
+  "play": {
+    "smallMB": 20,
+    "words": {
+      "title": {"en": "Which game should I play?", "gu": "કઈ ગેમ રમું?", "hi": "कौन सा गेम खेलूँ?"},
+      "who": {"en": "Who are you playing with?", "gu": "કોની સાથે રમવું છે?", "hi": "किसके साथ खेलना है?"},
+      "alone": {"en": "Alone", "gu": "એકલા", "hi": "अकेले"},
+      "here": {"en": "Friends next to me", "gu": "બાજુમાં બેઠેલા દોસ્ત", "hi": "पास बैठे दोस्त"},
+      "far": {"en": "Friends far away", "gu": "દૂર રહેતા દોસ્ત", "hi": "दूर रहने वाले दोस्त"},
+      "size": {"en": "How big can the download be?", "gu": "ડાઉનલોડ કેટલું મોટું ચાલે?", "hi": "डाउनलोड कितना बड़ा चलेगा?"},
+      "small": {"en": "Small, under {n} MB", "gu": "નાનું, {n} MB થી ઓછું", "hi": "छोटा, {n} MB से कम"},
+      "any": {"en": "Any size", "gu": "ગમે તેટલું", "hi": "कोई भी"},
+      "found": {"en": "Try these.", "gu": "આ રમી જુઓ.", "hi": "ये खेलकर देखें।"},
+      "again": {"en": "Choose again", "gu": "ફરી પસંદ કરો", "hi": "फिर चुनें"}
+    },
+    "games": {
+      "com.jk.volleyball": {
+        "alone": {"en": "6 against 6 against the computer, without internet.", "gu": "કમ્પ્યુટર સામે 6 સામે 6, ઇન્ટરનેટ વગર.", "hi": "कंप्यूटर के सामने 6 बनाम 6, बिना इंटरनेट।"},
+        "here": {"en": "One phone each, on the same Wi-Fi.", "gu": "દરેક પાસે પોતાનો ફોન, એક જ Wi-Fi પર.", "hi": "हर एक का अपना फ़ोन, एक ही Wi-Fi पर।"},
+        "far": {"en": "Open a room and send the link on WhatsApp. Needs internet.", "gu": "રૂમ ખોલો અને લિંક WhatsApp પર મોકલો. ઇન્ટરનેટ જોઈએ.", "hi": "रूम खोलें और लिंक WhatsApp पर भेजें। इंटरनेट चाहिए।"}
+      },
+      "com.jk.cargame": {
+        "alone": {"en": "Drive, work and follow a 20 chapter story, without internet.", "gu": "ગાડી ચલાવો, કામ કરો અને 20 ભાગની વાર્તા રમો, ઇન્ટરનેટ વગર.", "hi": "गाड़ी चलाएँ, काम करें और 20 भाग की कहानी खेलें, बिना इंटरनेट।"},
+        "here": {"en": "Play with a friend on the same Wi-Fi or hotspot.", "gu": "એક જ Wi-Fi કે હોટસ્પોટ પર દોસ્ત સાથે રમો.", "hi": "एक ही Wi-Fi या हॉटस्पॉट पर दोस्त के साथ खेलें।"}
+      },
+      "com.jk.ludo": {
+        "alone": {"en": "Play the computer at three levels, without internet.", "gu": "ત્રણ લેવલમાં કમ્પ્યુટર સામે રમો, ઇન્ટરનેટ વગર.", "hi": "तीन लेवल में कंप्यूटर से खेलें, बिना इंटरनेट।"},
+        "here": {"en": "Pass one phone around. No internet needed.", "gu": "એક જ ફોન વારાફરતી આપીને રમો. ઇન્ટરનેટ ન જોઈએ.", "hi": "एक ही फ़ोन बारी-बारी देकर खेलें। इंटरनेट नहीं चाहिए।"},
+        "far": {"en": "Create a room and send the 6 digit code. Needs internet.", "gu": "રૂમ બનાવો અને 6 આંકડાનો કોડ મોકલો. ઇન્ટરનેટ જોઈએ.", "hi": "रूम बनाएँ और 6 अंकों का कोड भेजें। इंटरनेट चाहिए।"}
+      },
+      "com.jk.cricket": {
+        "alone": {"en": "Street matches of 1, 2 or 5 overs, without internet.", "gu": "1, 2 કે 5 ઓવરની ગલી મેચ, ઇન્ટરનેટ વગર.", "hi": "1, 2 या 5 ओवर के गली मैच, बिना इंटरनेट।"},
+        "far": {"en": "Send a Challenge Code and see who scores more. You do not play at the same time.", "gu": "ચેલેન્જ કોડ મોકલો અને જુઓ કોના રન વધારે. સાથે એક જ સમયે રમાતું નથી.", "hi": "चैलेंज कोड भेजें और देखें किसके रन ज़्यादा। एक ही समय पर साथ नहीं खेलते।"}
+      }
+    }
+  },
   "after": {
     "good": ["Google Play Protect asks to scan. What do I do?", "The Install button does not work, or it asks for permission", "Installing the first game from JK Store"],
     "bad": ["How do I install JK Store?", "Where is the file I downloaded?", "Why does my phone show a warning?"]
@@ -55,6 +94,9 @@
     "thanks": {"en": "Glad it helped.", "gu": "મદદ થઈ એનો આનંદ છે.", "hi": "मदद हुई, अच्छा लगा।"},
     "sorry": {"en": "I do not have an answer for that. Try other words or tap one of these.", "gu": "આનો જવાબ મારી પાસે નથી. બીજા શબ્દોમાં લખો અથવા આમાંથી કોઈ દબાવો.", "hi": "इसका जवाब मेरे पास नहीं है। दूसरे शब्दों में लिखें या इनमें से कोई दबाएँ।"},
     "also": {"en": "Did you mean one of these?", "gu": "આમાંથી કંઈ પૂછવું હતું?", "hi": "क्या इनमें से कुछ पूछना था?"},
+    "helped": {"en": "Did this work?", "gu": "આનાથી થઈ ગયું?", "hi": "इससे हो गया?"},
+    "yes": {"en": "Yes", "gu": "હા", "hi": "हाँ"},
+    "no": {"en": "No", "gu": "ના", "hi": "नहीं"},
     "pick": {"en": "Choose your question", "gu": "તમારો સવાલ પસંદ કરો", "hi": "अपना सवाल चुनें"},
     "next": {"en": "Want to know more?", "gu": "હજી કંઈ જાણવું છે?", "hi": "और कुछ जानना है?"},
     "topics": {"en": "All topics", "gu": "બધા વિષય", "hi": "सारे विषय"},
@@ -67,6 +109,7 @@
     {
       "from": "How do I install JK Store?",
       "words": "~install ~instal ~instol installation nakhvu nakhvi nakhu nakhi nakhvani lagavvu dalna dale ~download ~daunlod melvvi joiye ~ઇન્સ્ટોલ ~ઈન્સ્ટોલ નાખવું નાખવી નાખું ~ડાઉનલોડ ~इंस्टॉल ~इंस्टाल ~डाउनलोड डालें डालना",
+      "no": "The Install button does not work, or it asks for permission",
       "next": ["Google Play Protect asks to scan. What do I do?", "The Install button does not work, or it asks for permission", "Where is the file I downloaded?"],
       "link": "install/",
       "button": {"en": "See it with pictures", "gu": "ચિત્ર સાથે જુઓ", "hi": "तस्वीरों के साथ देखें"}
@@ -80,6 +123,7 @@
     {
       "from": "Google Play Protect asks to scan. What do I do?",
       "words": "protect playprotect block blocked scan scanning sken google સ્કેન પ્રોટેક્ટ ગૂગલ स्कैन प्रोटेक्ट गूगल",
+      "no": "My screen looks different",
       "next": ["It says harmful, or it blocks the app", "My screen looks different", "How do I see that Play Protect is on?"],
       "link": "install/#protect",
       "button": { "en": "See every step", "gu": "દરેક સ્ટેપ જુઓ", "hi": "हर स्टेप देखें" }
@@ -92,16 +136,19 @@
     {
       "from": "How do I get updates?",
       "words": "~update ~updates upgrade ~apdet latest ~version notification suchna ~અપડેટ વર્ઝન સૂચના ~अपडेट वर्ज़न सूचना",
+      "no": "It is still not working",
       "next": ["Will an update remove my game's data?", "How do I stop auto update?", "Will it use my mobile data?"]
     },
     {
       "from": "The download stopped. What now?",
       "words": "stopped stop stuck atki atke atkyu atakyu slow dhimu dhime fail failed error pending nathi ruk ruka roki cache complete puru અટકી અટકે અટક્યું ધીમું નથી रुक रुका अटक धीमा नहीं",
+      "no": "It is still not working",
       "next": ["Will it use my mobile data?", "Where is the file I downloaded?", "It is still not working"]
     },
     {
       "from": "It says the app has a different key",
       "words": "key signature conflict conflicts package parse alag different notinstalled કી અલગ पैकेज की अलग",
+      "no": "It is still not working",
       "next": ["Will an update remove my game's data?", "How do I install JK Store?", "It is still not working"]
     },
     {
@@ -131,6 +178,7 @@
       "q": {"en": "The game does not open", "gu": "ગેમ ખૂલતી નથી", "hi": "गेम नहीं खुलता"},
       "a": {"en": "Close it and open it again. Some JK games, such as JK Car Game, open only when they are installed from JK Store. If yours came from somewhere else, install it again from JK Store.", "gu": "એને બંધ કરીને ફરી ખોલો. JK Car Game જેવી અમુક ગેમ JK Store માંથી ઇન્સ્ટોલ કરી હોય તો જ ખૂલે છે. બીજેથી લીધી હોય તો JK Store માંથી ફરી ઇન્સ્ટોલ કરો.", "hi": "उसे बंद करके फिर खोलें। JK Car Game जैसे कुछ गेम JK Store से इंस्टॉल किए हों तभी खुलते हैं। कहीं और से लिया हो तो JK Store से फिर इंस्टॉल करें।"},
       "words": "open opens opening khulti khultu khule khultu khulto crash crashes ~band close hang black screen start chalu chalti nathi ખૂલતી ખુલતી ખૂલતું ખુલતું બંધ ચાલતી नहीं खुलता खुलती खुल बंद चलता",
+      "no": "It says the app has a different key",
       "next": ["It says the app has a different key", "How do I get updates?", "It is still not working"]
     },
     {
@@ -185,16 +233,19 @@
       "from": "It says harmful, or it blocks the app",
       "words": "harmful harmfull blocked block rokyu rokay roke ~protect હાર્મફુલ રોકે બ્લોક हार्मफुल ब्लॉक रोके",
       "check": true,
+      "no": "It is still not working",
       "next": ["Is my APK real?", "How do I see that Play Protect is on?", "It is still not working"]
     },
     {
       "from": "The Install button does not work, or it asks for permission",
       "words": "~button dabatu dabay dabatu grey ~permission ~allow બટન દબાતું बटन दबता",
+      "no": "It is still not working",
       "next": ["Google Play Protect asks to scan. What do I do?", "Where is the file I downloaded?", "It is still not working"]
     },
     {
       "from": "Installing the first game from JK Store",
       "words": "~first paheli peli પહેલી पहला पहली",
+      "no": "The Install button does not work, or it asks for permission",
       "next": ["Google Play Protect asks to scan. What do I do?", "The game does not open", "How do I get updates?"]
     },
     {
@@ -207,12 +258,14 @@
     {
       "from": "My screen looks different",
       "words": "screen differently looks dekhay સ્ક્રીન स्क्रीन",
+      "no": "The Install button does not work, or it asks for permission",
       "next": ["The Install button does not work, or it asks for permission", "It says harmful, or it blocks the app", "It is still not working"]
     },
     {
       "q": {"en": "Where is the file I downloaded?", "gu": "ડાઉનલોડ કરેલી ફાઇલ ક્યાં છે?", "hi": "डाउनलोड की हुई फ़ाइल कहाँ है?"},
       "a": {"en": "Open your phone's Files app, then Downloads, and tap JK-Store.apk. In Chrome you can also tap the three dots, then Downloads.", "gu": "ફોનની Files એપ ખોલો, પછી Downloads, અને JK-Store.apk દબાવો. Chrome માં ઉપરના ત્રણ ટપકાં દબાવીને Downloads માં પણ મળશે.", "hi": "फ़ोन का Files ऐप खोलें, फिर Downloads, और JK-Store.apk दबाएँ। Chrome में तीन बिंदु दबाकर Downloads में भी मिलेगी।"},
       "words": "where kya kyan folder malti madti ~file ક્યાં મળતી ફોલ્ડર कहाँ मिलती फ़ोल्डर",
+      "no": "The download stopped. What now?",
       "next": ["The Install button does not work, or it asks for permission", "Google Play Protect asks to scan. What do I do?", "Is my APK real?"]
     },
     {
@@ -249,6 +302,7 @@
       "q": {"en": "It is still not working", "gu": "હજી પણ થતું નથી", "hi": "अभी भी नहीं हो रहा"},
       "a": {"en": "Restart the phone, check that it has free space and internet, and try once more. If it still fails, open JK Store, go to Settings, then Help, and tap Report a problem. Write your phone's name and what the screen says.", "gu": "ફોન બંધ કરીને ચાલુ કરો, ખાલી જગ્યા અને ઇન્ટરનેટ છે એ જુઓ, અને ફરી એક વાર પ્રયત્ન કરો. તોય ન થાય તો JK Store માં સેટિંગ, પછી મદદમાં જઈને સમસ્યા જણાવો દબાવો. ફોનનું નામ અને સ્ક્રીન પર શું લખેલું આવે છે એ લખો.", "hi": "फ़ोन बंद करके चालू करें, खाली जगह और इंटरनेट देखें, और एक बार फिर कोशिश करें। फिर भी न हो तो JK Store में सेटिंग, फिर मदद में जाकर समस्या बताएँ दबाएँ। फ़ोन का नाम और स्क्रीन पर क्या लिखा आता है, वह लिखें।"},
       "words": "still haji hajipan again હજી अभी",
+      "no": "How do I report a problem?",
       "next": ["How do I report a problem?", "Is my APK real?"]
     }
   ]

@@ -173,6 +173,10 @@ Navo jawab umervo hoy to `data/chat.json` ma `"answers": [` ni niche aa muko:
 
 Chat ma j APK tapasay che: "Check my APK" dabavo ke lakhvani jagya ni baju nu file button dabavo. Link paste kari ne moklo to link pan tapasay che. File kyay upload thati nathi.
 
+"Kai game ramu?" nu lakhan `data/chat.json` ma `play` ma che. Navi game aave to `games` ma eni line umero: `alone` ekla, `here` baju na dosto, `far` dur na dosto. Je na thay e na lakho. Size jate aave che. Jawab ma `no` etle user "Na" dabave tyare je sawal no jawab batavvo.
+
+Home par "Tame chhelle aavya pachhi navu" ni line jate aave che, kai karvanu nathi.
+
 Chat ma sawal ni andar sawal aave che. `topics` ma pehla dekhata vishay che, ane `ask` ma e vishay na sawal. Darek jawab ma `next` etle e jawab pachhi batavvana sawal. `ask` ane `next` ma sawal nu **English naam** barabar e j lakhvu. Bhul hoy to Action ma lal nishani aave.
 
 `words` ma user je rite lakhe e badha shabdo muko. Shabd pehla `~` etle e shabd samanya che (jem ke `~download`). `from` vala jawab Help page mathi ave che, e `data/pages.json` ma badlo.
