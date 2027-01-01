@@ -1,10 +1,46 @@
-# JK Store website
+<p align="center"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/head-website.svg" width="100%" alt="JK Store website: ek file badlo, akhi website badlay"></picture></p>
 
-Website: https://jaytailor9395.github.io/
+<p align="center"><a href="https://jaytailor9395.github.io/"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/b-kholo.svg" height="44" alt="Website kholo"></picture></a></p>
+
+<p align="center"><a href="https://github.com/jaytailor9395/JK-Store#readme"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/n-store.svg" height="34" alt="JK Store"></picture></a> <a href="https://github.com/jaytailor9395/JK-Store/blob/main/docs/GUIDE.md"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/n-guide.svg" height="34" alt="Guide"></picture></a> <a href="https://github.com/jaytailor9395/JK-Store/blob/main/docs/SPONSOR.md"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/n-sponsor.svg" height="34" alt="Sponsor"></picture></a> <a href="https://github.com/jaytailor9395/JK-Store/blob/main/docs/PATCH.md"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/n-patch.svg" height="34" alt="Patch"></picture></a> <a href="https://github.com/jaytailor9395/JK-Store/blob/main/kit/README.md"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/n-kit.svg" height="34" alt="Kit"></picture></a> <a href="https://github.com/jaytailor9395/JK-Store/blob/main/store/com.jk.volleyball/ROADMAP.md"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/n-road.svg" height="34" alt="Roadmap"></picture></a> <a href="https://github.com/jaytailor9395/JK-Store/blob/main/CHANGELOG.md"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/n-new.svg" height="34" alt="Kya naya hai"></picture></a></p>
 
 Badhi mahiti `data/site.json` ma che. E file badlo etle website jate badlay. Code ma kai adva ni jarur nathi.
 
-## Phone mathi site.json badalvu
+### Sharuat
+
+<table>
+<tr><td width="50%"><a href="#phone-mathi-sitejson-badalvu"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-pen.svg" width="26" height="26" align="absmiddle" alt=""></picture></a>&nbsp; <a href="#phone-mathi-sitejson-badalvu">Phone mathi badalvu</a></td><td width="50%"><a href="#laal-nishan-ave-to"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-warn.svg" width="26" height="26" align="absmiddle" alt=""></picture></a>&nbsp; <a href="#laal-nishan-ave-to">Laal nishan ave to</a></td></tr>
+<tr><td width="50%"><a href="#shu-kya-badalvu"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-find.svg" width="26" height="26" align="absmiddle" alt=""></picture></a>&nbsp; <a href="#shu-kya-badalvu">Shu kya badalvu</a></td><td></td></tr>
+</table>
+
+### Website par shu muki shakay
+
+<table>
+<tr><td width="50%"><a href="#news-umervi"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-radio.svg" width="26" height="26" align="absmiddle" alt=""></picture></a>&nbsp; <a href="#news-umervi">News umervi</a></td><td width="50%"><a href="#photo-umervo"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-photo.svg" width="26" height="26" align="absmiddle" alt=""></picture></a>&nbsp; <a href="#photo-umervo">Photo umervo</a></td></tr>
+<tr><td width="50%"><a href="#apps"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-box.svg" width="26" height="26" align="absmiddle" alt=""></picture></a>&nbsp; <a href="#apps">Apps</a></td><td width="50%"><a href="#avnari-app-jaldi-ave-che"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-clock.svg" width="26" height="26" align="absmiddle" alt=""></picture></a>&nbsp; <a href="#avnari-app-jaldi-ave-che">Avnari app</a></td></tr>
+<tr><td width="50%"><a href="#tahevar"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-diya.svg" width="26" height="26" align="absmiddle" alt=""></picture></a>&nbsp; <a href="#tahevar">Tahevar</a></td><td width="50%"><a href="#tahevar-card"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-card.svg" width="26" height="26" align="absmiddle" alt=""></picture></a>&nbsp; <a href="#tahevar-card">Tahevar card</a></td></tr>
+<tr><td width="50%"><a href="#rang-ane-aakaar"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-color.svg" width="26" height="26" align="absmiddle" alt=""></picture></a>&nbsp; <a href="#rang-ane-aakaar">Rang ane aakaar</a></td><td width="50%"><a href="#app-no-video"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-play.svg" width="26" height="26" align="absmiddle" alt=""></picture></a>&nbsp; <a href="#app-no-video">App no video</a></td></tr>
+<tr><td width="50%"><a href="#hindi"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-lang.svg" width="26" height="26" align="absmiddle" alt=""></picture></a>&nbsp; <a href="#hindi">Hindi</a></td><td width="50%"><a href="#privacy-terms-help"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-lock.svg" width="26" height="26" align="absmiddle" alt=""></picture></a>&nbsp; <a href="#privacy-terms-help">Privacy, Terms, Help</a></td></tr>
+</table>
+
+### Jate chale che
+
+<table>
+<tr><td width="50%"><a href="#update-ane-patch-ni-history"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-two.svg" width="26" height="26" align="absmiddle" alt=""></picture></a>&nbsp; <a href="#update-ane-patch-ni-history">Update ane patch</a></td><td width="50%"><a href="#volleyball-na-aamantran"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-ball.svg" width="26" height="26" align="absmiddle" alt=""></picture></a>&nbsp; <a href="#volleyball-na-aamantran">Volleyball na aamantran</a></td></tr>
+<tr><td width="50%"><a href="#apk-sachi-che-ke-nahi"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-shield.svg" width="26" height="26" align="absmiddle" alt=""></picture></a>&nbsp; <a href="#apk-sachi-che-ke-nahi">APK sachi che ke nahi</a></td><td width="50%"><a href="#google-ma-dekhadvu"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-globe.svg" width="26" height="26" align="absmiddle" alt=""></picture></a>&nbsp; <a href="#google-ma-dekhadvu">Google ma dekhadvu</a></td></tr>
+<tr><td width="50%"><a href="#jate-bane-che"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-robot.svg" width="26" height="26" align="absmiddle" alt=""></picture></a>&nbsp; <a href="#jate-bane-che">Jate bane che</a></td><td></td></tr>
+</table>
+
+### Banavnar mate
+
+<table>
+<tr><td width="50%"><a href="#pehli-var-chalu-karvu"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-setup.svg" width="26" height="26" align="absmiddle" alt=""></picture></a>&nbsp; <a href="#pehli-var-chalu-karvu">Pehli var chalu karvu</a></td><td width="50%"><a href="#code-ane-security"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-code.svg" width="26" height="26" align="absmiddle" alt=""></picture></a>&nbsp; <a href="#code-ane-security">Code ane security</a></td></tr>
+<tr><td width="50%"><a href="#dhyan-rakho"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-warn.svg" width="26" height="26" align="absmiddle" alt=""></picture></a>&nbsp; <a href="#dhyan-rakho">Dhyan rakho</a></td><td width="50%"><a href="#credits"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-heart.svg" width="26" height="26" align="absmiddle" alt=""></picture></a>&nbsp; <a href="#credits">Credits</a></td></tr>
+</table>
+
+<p align="center"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/kolam.svg" width="360" alt=""></picture></p>
+
+## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-pen.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;Phone mathi site.json badalvu
 
 1. Phone na browser ma GitHub kholo ane login karo.
 2. `jaytailor9395.github.io` repo kholo.
@@ -16,11 +52,11 @@ Badhi mahiti `data/site.json` ma che. E file badlo etle website jate badlay. Cod
 
 `"en"` etle English, `"gu"` etle Gujarati lakhan.
 
-## Laal nishan ave to
+## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-warn.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;Laal nishan ave to
 
 Repo ma upar **Actions** kholo. Laal nishan valu dabavo, tya kai line ma bhul che e lakhyu hase. Tya sudhi juni sachi website chalu j rahe che. File sudhari ne fari Commit karo.
 
-## Shu kya badalvu
+## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-find.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;Shu kya badalvu
 
 | Shu badalvu che | site.json ma kya |
 |---|---|
@@ -32,7 +68,7 @@ Repo ma upar **Actions** kholo. Laal nishan valu dabavo, tya kai line ma bhul ch
 | Darek app no rang | `apps` > `look` |
 | Ketli second e navu tapase | `site` > `checkEverySeconds` |
 
-### News umervi
+## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-radio.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;News umervi
 
 `"items": [` ni niche aa muko. `start` thi dekhay, `end` pachhi jate jati rahe. Be news vachche `,` joie.
 
@@ -45,7 +81,7 @@ Repo ma upar **Actions** kholo. Laal nishan valu dabavo, tya kai line ma bhul ch
 },
 ```
 
-### Photo umervo
+## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-photo.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;Photo umervo
 
 1. Repo ma `images` folder kholo, **Add file** > **Upload files** thi photo muko ane Commit karo.
 2. site.json ma `"photos": []` ne aam karo. Naam bilkul sarkhu joie, nana mota akshar pan.
@@ -56,27 +92,13 @@ Repo ma upar **Actions** kholo. Laal nishan valu dabavo, tya kai line ma bhul ch
 ]
 ```
 
-### Apps
+## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-box.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;Apps
 
 Kai karvanu nathi. JK-Store repo na `store/apps.json` ma navi app ke version ave etle website ma jate ave che. Koi app chhupavvi hoy to `apps` > `hide` ma eno package lakho: `"hide": ["com.jk.test"]`.
 
 `"directDownload": true` karo to darek app ni APK sidhi website parthi download thase. Atyare JK Store sivay ni app mate loko ne JK Store tarfe mokle che.
 
-### Tahevar
-
-App ma je 14 tahevar che e j website par jate ave che: 5 divas pehla thi 5 divas pachhi sudhi. Samay website na server mathi ave che ane India na samay ma ganay che, phone ni tarikh badalva thi kai nahi thay. Tarikh 2031 sudhi `festivals` ma che.
-
-- **Joi levu:** link pachhal `?fest=diwali` lakho. Naam: newyear, uttarayan, republic, eid, shivratri, holi, independence, rakhi, janmashtami, ganesh, navratri, dussehra, diwali, christmas.
-- **Tarikh badalvi:** JK-Store repo na `store/festivals.json` ma badlo to app ane website banne ma badlay. Khali website mate `festivals` > `list` ma `dates` badlo.
-- **Badha bandh karva:** `festivals` ma `"show": false`.
-
-### Privacy, Terms, Help
-
-Aa lakhan `data/pages.json` ma che. Badlo tyare upar `updated` ma aaj ni tarikh pan lakho. App ma Privacy ke Terms badlo to ahi pan badaljo, banne sarkha rehva joie.
-
-Loko ne sawal mate email apvo hoy to `site.json` ma `contact` > `email` bharo. E Privacy page par ane website na chhella bhag ma dekhase.
-
-### Avnari app ("jaldi ave che")
+## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-clock.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;Avnari app ("jaldi ave che")
 
 `site.json` ma `"soon": []` ne aam karo. App ni yaadi pachhi "?" sathe eni mahiti dekhase. E j English naam thi app JK Store ma ave etle aa box jate jatu rahe.
 
@@ -86,34 +108,52 @@ Loko ne sawal mate email apvo hoy to `site.json` ma `contact` > `email` bharo. E
 ],
 ```
 
-### Rang ane aakaar
+## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-diya.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;Tahevar
 
-Website na 4 rang JK Store na icon na j che: `colors` ma `red`, `amber`, `teal`, `navy`. Darek app no potano rang `apps` > `look` ma che, jem ke `"com.jk.ludo": "teal"`. Navi app ne rang na apo to jate male che. Pehla page na chitra ma navi app no icon jate avi jay che.
+App ma je 14 tahevar che e j website par jate ave che: 5 divas pehla thi 5 divas pachhi sudhi. Samay website na server mathi ave che ane India na samay ma ganay che, phone ni tarikh badalva thi kai nahi thay. Tarikh 2031 sudhi `festivals` ma che.
 
-### Tahevar card
+- **Joi levu:** link pachhal `?fest=diwali` lakho. Naam: newyear, uttarayan, republic, eid, shivratri, holi, independence, rakhi, janmashtami, ganesh, navratri, dussehra, diwali, christmas.
+- **Tarikh badalvi:** JK-Store repo na `store/festivals.json` ma badlo to app ane website banne ma badlay. Khali website mate `festivals` > `list` ma `dates` badlo.
+- **Badha bandh karva:** `festivals` ma `"show": false`.
+
+## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-card.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;Tahevar card
 
 https://jaytailor9395.github.io/card/ par loko naam lakhi ne card banave ane mokle. Card phone ma j bane che.
 
-### App no video
+## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-color.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;Rang ane aakaar
+
+Website na 4 rang JK Store na icon na j che: `colors` ma `red`, `amber`, `teal`, `navy`. Darek app no potano rang `apps` > `look` ma che, jem ke `"com.jk.ludo": "teal"`. Navi app ne rang na apo to jate male che. Pehla page na chitra ma navi app no icon jate avi jay che.
+
+## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-play.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;App no video
 
 JK-Store repo ma `store/<package>/trailer.mp4` muko, athva `info.json` ma `"video": "https://..."` (YouTube) lakho. App page par jate dekhase.
 
-### Update ane patch ni history
+## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-lang.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;Hindi
+
+Darek lakhan ma `"hi"` etle Hindi. Navu lakhan umero tyare `"hi"` na lakho to English dekhase.
+
+## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-lock.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;Privacy, Terms, Help
+
+Aa lakhan `data/pages.json` ma che. Badlo tyare upar `updated` ma aaj ni tarikh pan lakho. App ma Privacy ke Terms badlo to ahi pan badaljo, banne sarkha rehva joie.
+
+Loko ne sawal mate email apvo hoy to `site.json` ma `contact` > `email` bharo. E Privacy page par ane website na chhella bhag ma dekhase.
+
+## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-two.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;Update ane patch ni history
 
 https://jaytailor9395.github.io/history/ par darek app na **Update** (navu version) ane **Patch** (nano sudharo, version e j) be alag yaadi ma dekhay che. Kai karvanu nathi: JK Store ni yaadi (`store/apps.json`) mathi jate ave che.
 
 - Khali patch batavva: `?t=patch`. Khali ek app: `?a=com.jk.ludo`.
 - Page `history` folder ma che. Eni link `site.json` na `contact` > `links` ma ane darek pana ni niche (`tools/page.template.html`) che.
 
-### Volleyball na aamantran
+## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-ball.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;Volleyball na aamantran
 
 `vb` page: `?r=ABCDE` room, `?c=ABCDEFGHJK` clan, `?f=ABCDEFGHJK` mitra. JK Volleyball game WhatsApp par aa link moke che, adta e game khule che. Game na hoy to page par code ane rit dekhay che. JK Store ma game ave etle page par store ni link jate avi jase.
 
-### APK sachi che ke nahi
+## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-shield.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;APK sachi che ke nahi
 
 https://jaytailor9395.github.io/check/ link mokalo. Tya APK file ke download link banne check thay che. Lakhan `data/pages.json` ma `words` > `checkTitle`, `checkLead` vagere ma che.
 
-### Google ma dekhadvu
+## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-globe.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;Google ma dekhadvu
 
 1. https://search.google.com/search-console kholo ane tamara Google account thi login karo.
 2. **URL prefix** ma `https://jaytailor9395.github.io/` lakho.
@@ -121,32 +161,31 @@ https://jaytailor9395.github.io/check/ link mokalo. Tya APK file ke download lin
 4. `site.json` ma `site` > `googleCode` ma e code muko ane Commit karo. 3 minute pachhi Google ma **Verify** dabavo.
 5. **Sitemaps** ma `sitemap.xml` lakhi ne **Submit** karo.
 
-### Hindi
-
-Darek lakhan ma `"hi"` etle Hindi. Navu lakhan umero tyare `"hi"` na lakho to English dekhase.
-
-### Jate bane che
+## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-robot.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;Jate bane che
 
 - Darek app nu page: `https://jaytailor9395.github.io/app/com.jk.cargame/`. Navi app nu page tarat khule che, share karta photo 3 kalak ma avi jay.
 - Juna version, SHA-256 code ane permission: `apps.json` mathi.
 - GitHub 60 divas sudhi repo ma kai na badlay to dar 3 kalak nu kaam bandh kari de che. Tyare **Actions** > **Website** ma **Enable** dabavo.
 
-## Pehli var chalu karvu
+## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-setup.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;Pehli var chalu karvu
 
 1. Repo ma **Settings** > **Pages** kholo.
 2. **Build and deployment** ma **Source** ne **GitHub Actions** karo.
 3. **Actions** > **Website** > **Run workflow** dabavo. Lilu nishan ave etle website chalu.
 
-## Code ane security
+## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-code.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;Code ane security
 
 `js`, `css`, `sw.js` ane `tools` no code dabavelo che, sidho na badalvo. Vanchay evo asal code `jk-store-website-source.zip` ma che (malik pase). Ema badlo, pachhi `npm i` ane `node make-public.mjs <aa repo no folder>` chalavo. `data` ane `images` pehla jem j sidha badlay che.
 
 Website khali potani file ane JK-Store repo mathi j code, photo ke mahiti le che, biji badhi jagya browser roke che.
 
-## Dhyan rakho
+## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-warn.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;Dhyan rakho
 
-Aa repo badha joi shake che. Password, key, token ke private file ahi kyarey na muko.
+> [!CAUTION]
+> Aa repo badha joi shake che. Password, key, token ke private file ahi kyarey na muko.
 
-## Credits
+## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-heart.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;Credits
 
 QR: qrcode-generator (MIT). Font: Baloo Bhai 2 ane Baloo 2, Ek Type (SIL OFL). License `lib/LICENSES.txt` ane `fonts/OFL.txt` ma che. Badha aakaar ane tahevar na chitra code thi banavela che.
+
+<p align="center"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/kolam.svg" width="360" alt=""></picture></p>
