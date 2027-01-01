@@ -245,7 +245,7 @@
 
   "footer": {
     "madeIn": { "en": "Made in India", "gu": "ભારતમાં બનેલું", "hi": "भारत में बना" },
-    "credits": { "en": "Shapes and festival pictures drawn in code. QR codes by qrcode-generator (MIT). Baloo Bhai 2 and Baloo 2 by Ek Type (OFL).", "gu": "આકાર અને તહેવારનાં ચિત્રો કોડથી બનાવેલાં છે. QR: qrcode-generator (MIT). ફોન્ટ: Baloo Bhai 2 અને Baloo 2, Ek Type (OFL).", "hi": "आकार और त्योहार की तस्वीरें कोड से बनी हैं। QR: qrcode-generator (MIT)। फ़ॉन्ट: Baloo Bhai 2 और Baloo 2, Ek Type (OFL)।" }
+    "credits": { "en": "Festival pictures drawn in code. QR codes by qrcode-generator (MIT). Anek typeface by Ek Type (OFL).", "gu": "તહેવારનાં ચિત્રો કોડથી બનાવેલાં છે. QR: qrcode-generator (MIT). ફોન્ટ: Anek, Ek Type (OFL).", "hi": "त्योहार की तस्वीरें कोड से बनी हैं। QR: qrcode-generator (MIT)। फ़ॉन्ट: Anek, Ek Type (OFL)।" }
   },
 
   "words": {

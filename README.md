@@ -124,11 +124,11 @@ https://jaytailor9395.github.io/card/ par loko naam lakhi ne card banave ane mok
 
 ## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-color.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;Rang ane aakaar
 
-Website na 4 rang JK Store na icon na j che: `colors` ma `red`, `amber`, `teal`, `navy`. Darek app no potano rang `apps` > `look` ma che, jem ke `"com.jk.ludo": "teal"`. Navi app ne rang na apo to jate male che.
+Website safed ane saaf che, ane app na asli photo j main dekhay che. `colors` ma `red` button no rang che, `teal` check no rang, `text` lakhan no ane `paper` pachhal no. `apps` > `look` no rang khali ubha photo vali app (jem ke JK Ludo) ni pachhal dekhay che. Navi app ne rang na apo to jate male che.
 
-Upar chandra (☾) nu button dabave to website kali thay, suraj dabave to pachi safed. Je pasand kare e ena phone ma yaad rahe che.
+Pehla page par upar je moto photo che e chhelle update thayeli app no **bijo** screenshot che. App ni yaadi ma **pehlo** screenshot dekhay che. Etle JK-Store repo ma sauthi saras be photo pehla rakho.
 
-Pehla page na chitra ma navi app no icon jate avi jay che.
+Upar chandra nu button dabave to website kali thay, suraj dabave to pachi safed. Je pasand kare e ena phone ma yaad rahe che.
 
 ## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-play.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;App no video
 
