@@ -70,6 +70,8 @@ Repo ma upar **Actions** kholo. Laal nishan valu dabavo, tya kai line ma bhul ch
 
 ## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-radio.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;News umervi
 
+News potana page par dekhay che: https://jaytailor9395.github.io/news/ (niche nu News button).
+
 `"items": [` ni niche aa muko. `start` thi dekhay, `end` pachhi jate jati rahe. Be news vachche `,` joie.
 
 ```json
