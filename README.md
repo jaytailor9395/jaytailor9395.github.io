@@ -94,7 +94,9 @@ Repo ma upar **Actions** kholo. Laal nishan valu dabavo, tya kai line ma bhul ch
 
 ## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-box.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;Apps
 
-Kai karvanu nathi. JK-Store repo na `store/apps.json` ma navi app ke version ave etle website ma jate ave che. Koi app chhupavvi hoy to `apps` > `hide` ma eno package lakho: `"hide": ["com.jk.test"]`.
+Kai karvanu nathi. JK-Store repo na `store/apps.json` ma navi app ke version ave etle website ma jate ave che. Je app ma chhelle kai navu avyu hoy e sauthi upar dekhay che. Koi app chhupavvi hoy to `apps` > `hide` ma eno package lakho: `"hide": ["com.jk.test"]`.
+
+App nu lakhan English ma JK Store mathi ave che. Gujarati ane Hindi `apps` > `words` ma che, tya `"gu"` ane `"hi"` badlo. App ma kai motu badlay to aa be pan badaljo.
 
 `"directDownload": true` karo to darek app ni APK sidhi website parthi download thase. Atyare JK Store sivay ni app mate loko ne JK Store tarfe mokle che.
 
@@ -122,7 +124,11 @@ https://jaytailor9395.github.io/card/ par loko naam lakhi ne card banave ane mok
 
 ## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-color.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;Rang ane aakaar
 
-Website na 4 rang JK Store na icon na j che: `colors` ma `red`, `amber`, `teal`, `navy`. Darek app no potano rang `apps` > `look` ma che, jem ke `"com.jk.ludo": "teal"`. Navi app ne rang na apo to jate male che. Pehla page na chitra ma navi app no icon jate avi jay che.
+Website na 4 rang JK Store na icon na j che: `colors` ma `red`, `amber`, `teal`, `navy`. Darek app no potano rang `apps` > `look` ma che, jem ke `"com.jk.ludo": "teal"`. Navi app ne rang na apo to jate male che.
+
+Upar chandra (☾) nu button dabave to website kali thay, suraj dabave to pachi safed. Je pasand kare e ena phone ma yaad rahe che.
+
+Pehla page na chitra ma navi app no icon jate avi jay che.
 
 ## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-play.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;App no video
 
@@ -143,11 +149,11 @@ Loko ne sawal mate email apvo hoy to `site.json` ma `contact` > `email` bharo. E
 https://jaytailor9395.github.io/history/ par darek app na **Update** (navu version) ane **Patch** (nano sudharo, version e j) be alag yaadi ma dekhay che. Kai karvanu nathi: JK Store ni yaadi (`store/apps.json`) mathi jate ave che.
 
 - Khali patch batavva: `?t=patch`. Khali ek app: `?a=com.jk.ludo`.
-- Page `history` folder ma che. Eni link `site.json` na `contact` > `links` ma ane darek pana ni niche (`tools/page.template.html`) che.
+- Page `history` folder ma che. Eni link darek pana ni chhelli patti ma ane "Navu shu che" ni niche jate ave che. Ek app na badha ferfar `?a=` thi khule che.
 
 ## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-ball.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;Volleyball na aamantran
 
-`vb` page: `?r=ABCDE` room, `?c=ABCDEFGHJK` clan, `?f=ABCDEFGHJK` mitra. JK Volleyball game WhatsApp par aa link moke che, adta e game khule che. Game na hoy to page par code ane rit dekhay che. JK Store ma game ave etle page par store ni link jate avi jase.
+`vb` page: `?r=ABCDE` room, `?c=ABCDEFGHJK` clan, `?f=ABCDEFGHJK` mitra. JK Volleyball game WhatsApp par aa link moke che, adta e game khule che. Game na hoy to page par code, rit ane **JK Store mathi game lo** nu button dekhay che.
 
 ## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-shield.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;APK sachi che ke nahi
 
@@ -175,7 +181,7 @@ https://jaytailor9395.github.io/check/ link mokalo. Tya APK file ke download lin
 
 ## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-code.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;Code ane security
 
-`js`, `css`, `sw.js` ane `tools` no code dabavelo che, sidho na badalvo. Vanchay evo asal code `jk-store-website-source.zip` ma che (malik pase). Ema badlo, pachhi `npm i` ane `node make-public.mjs <aa repo no folder>` chalavo. `data` ane `images` pehla jem j sidha badlay che.
+`js`, `css`, `sw.js` ane `tools` no code dabavelo che, sidho na badalvo. Vanchay evo asal code `jk-store-website-source.zip` ma che (malik pase). Ema badlo, pachhi `npm i` ane `node make-public.mjs <aa repo no folder>` chalavo, e `js`, `css`, `sw.js`, `history` ane `vb` no code banavi ne muki de che. `data` ane `images` pehla jem j sidha badlay che.
 
 Website khali potani file ane JK-Store repo mathi j code, photo ke mahiti le che, biji badhi jagya browser roke che.
 
