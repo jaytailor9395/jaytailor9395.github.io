@@ -192,6 +192,6 @@ Website khali potani file ane JK-Store repo mathi j code, photo ke mahiti le che
 
 ## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-heart.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;Credits
 
-QR: qrcode-generator (MIT). Font: Baloo Bhai 2 ane Baloo 2, Ek Type (SIL OFL). License `lib/LICENSES.txt` ane `fonts/OFL.txt` ma che. Badha aakaar ane tahevar na chitra code thi banavela che.
+QR: qrcode-generator (MIT). Font: Anek, Ek Type (SIL OFL). License `lib/LICENSES.txt` ane `fonts/OFL.txt` ma che. Tahevar na chitra code thi banavela che.
 
 <p align="center"><picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/kolam.svg" width="360" alt=""></picture></p>
