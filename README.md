@@ -157,6 +157,22 @@ https://jaytailor9395.github.io/history/ par darek app na **Update** (navu versi
 
 `vb` page: `?r=ABCDE` room, `?c=ABCDEFGHJK` clan, `?f=ABCDEFGHJK` mitra. JK Volleyball game WhatsApp par aa link moke che, adta e game khule che. Game na hoy to page par code, rit ane **JK Store mathi game lo** nu button dekhay che.
 
+## Help chat
+
+Badha page par niche "Help" button che. User sawal lakhe ane tarat jawab male. Aa manas nathi, `data/chat.json` mathi taiyar jawab ape che. Message kyay mokalatu nathi, etle spam thai shaktu nathi.
+
+Navo jawab umervo hoy to `data/chat.json` ma `"answers": [` ni niche aa muko:
+
+```json
+{
+  "q": { "en": "Question?", "gu": "સવાલ?" },
+  "a": { "en": "Answer.", "gu": "જવાબ." },
+  "words": "user lakhe evu shabdo English ane Gujarati ma"
+},
+```
+
+`words` ma user je rite lakhe e badha shabdo muko. Shabd pehla `~` etle e shabd samanya che (jem ke `~download`). `from` vala jawab Help page mathi ave che, e `data/pages.json` ma badlo.
+
 ## Install na step ane nani photo
 
 https://jaytailor9395.github.io/install/ par install na step chitra sathe che. Lakhan `site.json` ma `contact` > `steps` mathi ave che.

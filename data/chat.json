@@ -1,0 +1,118 @@
+{
+  "first": ["How do I install JK Store?", "Is my APK real?", "The download stopped. What now?", "Is it free?"],
+  "names": {
+    "com.jk.cargame": "car gadi gaadi kar driving ગાડી કાર गाड़ी कार",
+    "com.jk.ludo": "ludo luddo ludu લૂડો લુડો लूडो लुडो",
+    "com.jk.cricket": "cricket kriket ક્રિકેટ क्रिकेट",
+    "com.jk.volleyball": "volleyball volly volley vollyball વોલીબોલ वॉलीबॉल",
+    "com.jk.calculator": "calculator calc ganatri emi gst કેલ્ક્યુલેટર ગણતરી कैलकुलेटर"
+  },
+  "words": {
+    "title": {"en": "JK Help", "gu": "JK મદદ", "hi": "JK मदद"},
+    "note": {"en": "Automatic answers. What you type stays on your phone.", "gu": "જાતે મળતા જવાબ. તમે જે લખો એ તમારા ફોનમાં જ રહે છે.", "hi": "अपने आप मिलने वाले जवाब। आप जो लिखते हैं वह आपके फ़ोन में ही रहता है।"},
+    "hello": {"en": "Hello. What do you need help with?", "gu": "નમસ્તે. શેમાં મદદ જોઈએ છે?", "hi": "नमस्ते। किसमें मदद चाहिए?"},
+    "thanks": {"en": "Glad it helped.", "gu": "મદદ થઈ એનો આનંદ છે.", "hi": "मदद हुई, अच्छा लगा।"},
+    "sorry": {"en": "I do not have an answer for that. Try other words or tap one of these.", "gu": "આનો જવાબ મારી પાસે નથી. બીજા શબ્દોમાં લખો અથવા આમાંથી કોઈ દબાવો.", "hi": "इसका जवाब मेरे पास नहीं है। दूसरे शब्दों में लिखें या इनमें से कोई दबाएँ।"},
+    "also": {"en": "Did you mean one of these?", "gu": "આમાંથી કંઈ પૂછવું હતું?", "hi": "क्या इनमें से कुछ पूछना था?"},
+    "write": {"en": "Write your question", "gu": "તમારો સવાલ લખો", "hi": "अपना सवाल लिखें"},
+    "send": {"en": "Send", "gu": "મોકલો", "hi": "भेजें"},
+    "apps": {"en": "These are the JK apps.", "gu": "આ JK ની એપ છે.", "hi": "ये JK के ऐप हैं।"},
+    "open": {"en": "Open {name}", "gu": "{name} ખોલો", "hi": "{name} खोलें"}
+  },
+  "answers": [
+    {
+      "from": "How do I install JK Store?",
+      "words": "~install ~instal ~instol installation nakhvu nakhvi nakhu nakhi nakhvani lagavvu dalna dale ~download ~daunlod melvvi joiye ~ઇન્સ્ટોલ ~ઈન્સ્ટોલ નાખવું નાખવી નાખું ~ડાઉનલોડ ~इंस्टॉल ~इंस्टाल ~डाउनलोड डालें डालना",
+      "link": "install/",
+      "button": {"en": "See it with pictures", "gu": "ચિત્ર સાથે જુઓ", "hi": "तस्वीरों के साथ देखें"}
+    },
+    {
+      "from": "Why does my phone show a warning?",
+      "words": "warning warn harmful unsafe danger dangerous virus risk safe safety secure chetavni khatro surakshit salamat protect blocked block allow unknown source ચેતવણી વાયરસ સુરક્ષિત સલામત ખતરો चेतावनी वायरस सुरक्षित खतरा",
+      "link": "check/",
+      "button": {"en": "Check my file", "gu": "મારી ફાઇલ તપાસો", "hi": "मेरी फ़ाइल जाँचें"}
+    },
+    {
+      "from": "Which phones does it work on?",
+      "words": "phone fon mobile android iphone ios apple laptop computer pc windows support supported chalse chalshe compatible old juno requirement ફોન મોબાઇલ આઇફોન કમ્પ્યુટર ચાલશે फोन फ़ोन मोबाइल आईफोन चलेगा कंप्यूटर"
+    },
+    {
+      "from": "How do I get updates?",
+      "words": "~update ~updates upgrade ~apdet latest ~version notification suchna ~અપડેટ વર્ઝન સૂચના ~अपडेट वर्ज़न सूचना"
+    },
+    {
+      "from": "The download stopped. What now?",
+      "words": "stopped stop stuck atki atke atkyu atakyu slow dhimu dhime fail failed error pending nathi ruk ruka roki cache complete puru અટકી અટકે અટક્યું ધીમું નથી रुक रुका अटक धीमा नहीं"
+    },
+    {
+      "from": "It says the app has a different key",
+      "words": "key signature conflict conflicts package parse alag different notinstalled કી અલગ पैकेज की अलग"
+    },
+    {
+      "from": "Can I send an app to a friend without internet?",
+      "words": "friend dost mitra send mokalvi mokalvu moklu mokli bhejna bheje share offline bluetooth quickshare દોસ્ત મિત્ર મોકલવી મોકલું મોકલી શેર दोस्त भेजना भेजें शेयर"
+    },
+    {
+      "from": "How do I report a problem?",
+      "words": "report problem problam issue bug complaint fariyad contact sampark number email whatsapp call human person manas vaat shikayat owner talk support feedback suggestion samasya taklif સમસ્યા ફરિયાદ સંપર્ક નંબર વાત માણસ તકલીફ समस्या शिकायत संपर्क नंबर बात इंसान"
+    },
+    {
+      "q": {"en": "Is it free?", "gu": "મફત છે?", "hi": "मुफ़्त है?"},
+      "a": {"en": "Downloading the apps is free. JK Store has no ads and needs no login.", "gu": "એપ ડાઉનલોડ કરવી મફત છે. JK Store માં જાહેરાત નથી અને લોગિન જોઈતું નથી.", "hi": "ऐप डाउनलोड करना मुफ़्त है। JK Store में विज्ञापन नहीं है और लॉगिन नहीं चाहिए।"},
+      "words": "free mafat muft paisa paise price cost pay paid charge rupees ads ad jaherat advertisement login account મફત પૈસા જાહેરાત લોગિન मुफ्त मुफ़्त पैसे विज्ञापन लॉगिन"
+    },
+    {
+      "q": {"en": "Is my APK real?", "gu": "મારી APK સાચી છે?", "hi": "मेरी APK असली है?"},
+      "a": {"en": "Choose the file on the Check page. It tells you at once if the file is from JK. You can check a download link there too.", "gu": "તપાસો પેજ પર ફાઇલ પસંદ કરો. ફાઇલ JK ની છે કે નહીં એ તરત દેખાશે. ત્યાં ડાઉનલોડ લિંક પણ તપાસી શકાય.", "hi": "जाँचें पेज पर फ़ाइल चुनें। फ़ाइल JK की है या नहीं, तुरंत दिखेगा। वहाँ डाउनलोड लिंक भी जाँच सकते हैं।"},
+      "words": "real fake asli nakli sachi sacho khoti original check tapas tapasvi verify apk file link duplicate sha સાચી ખોટી નકલી અસલી તપાસ ફાઇલ લિંક असली नकली जाँच फ़ाइल लिंक",
+      "link": "check/",
+      "button": {"en": "Open Check", "gu": "તપાસો ખોલો", "hi": "जाँचें खोलें"}
+    },
+    {
+      "q": {"en": "The game does not open", "gu": "ગેમ ખૂલતી નથી", "hi": "गेम नहीं खुलता"},
+      "a": {"en": "Close it and open it again. Some JK games, such as JK Car Game, open only when they are installed from JK Store. If yours came from somewhere else, install it again from JK Store.", "gu": "એને બંધ કરીને ફરી ખોલો. JK Car Game જેવી અમુક ગેમ JK Store માંથી ઇન્સ્ટોલ કરી હોય તો જ ખૂલે છે. બીજેથી લીધી હોય તો JK Store માંથી ફરી ઇન્સ્ટોલ કરો.", "hi": "उसे बंद करके फिर खोलें। JK Car Game जैसे कुछ गेम JK Store से इंस्टॉल किए हों तभी खुलते हैं। कहीं और से लिया हो तो JK Store से फिर इंस्टॉल करें।"},
+      "words": "open opens opening khulti khultu khule khultu khulto crash crashes ~band close hang black screen start chalu chalti nathi ખૂલતી ખુલતી ખૂલતું ખુલતું બંધ ચાલતી नहीं खुलता खुलती खुल बंद चलता"
+    },
+    {
+      "q": {"en": "What happens to my data?", "gu": "મારા ડેટાનું શું થાય છે?", "hi": "मेरे डेटा का क्या होता है?"},
+      "a": {"en": "Your profile name, points, lists and settings stay on your phone. Uninstalling JK Store removes them. The Privacy page has every detail.", "gu": "પ્રોફાઇલનું નામ, પોઇન્ટ, યાદી અને સેટિંગ તમારા ફોનમાં જ રહે છે. JK Store અનઇન્સ્ટોલ કરો એટલે એ જતાં રહે છે. પૂરી વિગત પ્રાઇવસી પેજ પર છે.", "hi": "प्रोफ़ाइल का नाम, पॉइंट, सूची और सेटिंग आपके फ़ोन में ही रहते हैं। JK Store अनइंस्टॉल करने पर वे हट जाते हैं। पूरी जानकारी प्राइवेसी पेज पर है।"},
+      "words": "data privacy private mahiti information delete uninstall remove kadhvi kadhi permission parvangi tracking ડેટા માહિતી પ્રાઇવસી પરવાનગી કાઢવી डेटा जानकारी प्राइवेसी अनुमति हटाना",
+      "link": "privacy/",
+      "button": {"en": "Read Privacy", "gu": "પ્રાઇવસી વાંચો", "hi": "प्राइवेसी पढ़ें"}
+    },
+    {
+      "q": {"en": "Will it use my mobile data?", "gu": "મોબાઇલ ડેટા વપરાશે?", "hi": "मोबाइल डेटा लगेगा?"},
+      "a": {"en": "Downloads can use mobile data. Auto update runs on Wi-Fi only, and you can turn it off in Settings.", "gu": "ડાઉનલોડમાં મોબાઇલ ડેટા વપરાઈ શકે. ઓટો અપડેટ ફક્ત Wi-Fi પર થાય છે અને સેટિંગમાંથી બંધ કરી શકાય.", "hi": "डाउनलोड में मोबाइल डेटा लग सकता है। ऑटो अपडेट सिर्फ़ Wi-Fi पर होता है और सेटिंग से बंद कर सकते हैं।"},
+      "words": "wifi wi-fi mobiledata netpack net internet auto વાઇફાઇ નેટ ઇન્ટરનેટ वाईफाई नेट इंटरनेट ऑटो"
+    },
+    {
+      "q": {"en": "Which languages are there?", "gu": "કઈ ભાષા છે?", "hi": "कौन सी भाषाएँ हैं?"},
+      "a": {"en": "This website is in English, Gujarati and Hindi. Change it at the top. JK Store also has Hinglish.", "gu": "આ વેબસાઇટ અંગ્રેજી, ગુજરાતી અને હિન્દીમાં છે. ઉપરથી બદલો. JK Store માં હિંગ્લિશ પણ છે.", "hi": "यह वेबसाइट अंग्रेज़ी, गुजराती और हिन्दी में है। ऊपर से बदलें। JK Store में हिंग्लिश भी है।"},
+      "words": "language languages bhasha gujarati hindi english hinglish ભાષા ગુજરાતી હિન્દી અંગ્રેજી भाषा गुजराती हिन्दी हिंदी अंग्रेज़ी"
+    },
+    {
+      "q": {"en": "How do I make a festival card?", "gu": "તહેવારનું કાર્ડ કેવી રીતે બનાવું?", "hi": "त्योहार का कार्ड कैसे बनाऊँ?"},
+      "a": {"en": "Write your name, choose a festival, then send the card or save the picture.", "gu": "નામ લખો, તહેવાર પસંદ કરો, પછી કાર્ડ મોકલો અથવા ચિત્ર સેવ કરો.", "hi": "नाम लिखें, त्योहार चुनें, फिर कार्ड भेजें या तस्वीर सेव करें।"},
+      "words": "card festival tahevar tehvar wish diwali uttarayan holi navratri કાર્ડ તહેવાર દિવાળી ઉત્તરાયણ कार्ड त्योहार दिवाली होली",
+      "link": "card/",
+      "button": {"en": "Make a card", "gu": "કાર્ડ બનાવો", "hi": "कार्ड बनाएँ"}
+    },
+    {
+      "q": {"en": "What is new?", "gu": "નવું શું છે?", "hi": "नया क्या है?"},
+      "a": {"en": "The News page lists the newest version of every app.", "gu": "સમાચાર પેજ પર દરેક એપનું છેલ્લું વર્ઝન અને એમાં શું નવું છે એ દેખાય છે.", "hi": "समाचार पेज पर हर ऐप का नया वर्ज़न और उसमें क्या नया है, दिखता है।"},
+      "words": "new news navu nava naya whatsnew changes changelog નવું સમાચાર नया समाचार",
+      "link": "news/",
+      "button": {"en": "Open News", "gu": "સમાચાર ખોલો", "hi": "समाचार खोलें"}
+    },
+    {
+      "q": {"en": "Can I write a review?", "gu": "રિવ્યૂ લખી શકું?", "hi": "रिव्यू लिख सकता हूँ?"},
+      "a": {"en": "Ratings and reviews are not open yet.", "gu": "રેટિંગ અને રિવ્યૂ હજી ચાલુ નથી.", "hi": "रेटिंग और रिव्यू अभी चालू नहीं हैं।"},
+      "words": "review reviews rating star stars રિવ્યૂ રેટિંગ रिव्यू रेटिंग"
+    },
+    {
+      "q": {"en": "Who makes these apps?", "gu": "આ એપ કોણ બનાવે છે?", "hi": "ये ऐप कौन बनाता है?"},
+      "a": {"en": "JK makes JK Store and all its apps, in India.", "gu": "JK Store અને એની બધી એપ JK ભારતમાં બનાવે છે.", "hi": "JK Store और उसके सारे ऐप JK भारत में बनाता है।"},
+      "words": "made makes maker developer banavi banavyu india બનાવી બનાવ્યું બનાવે बनाया बनाता"
+    }
+  ]
+}
