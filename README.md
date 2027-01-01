@@ -191,6 +191,14 @@ App na page par "Get it in JK Store" dabave etle phone ma JK Store hoy to e app 
 
 App na photo ni nani copy GitHub jate banave che, jethi website jaldi khule. Photo par dabave tyare asli photo khule che. Navi app na photo pehla thoda kalak asli size ma dekhay, pachhi jate nana thai jay. Kai karvanu nathi.
 
+## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-hoard.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;Sponsor page
+
+https://jaytailor9395.github.io/sponsor/ : JK Volleyball ni 12 jagya na photo. Customer naam lakhe etle darek photo ma board par e j naam dekhay, photo dabave etle form khule, pachi WhatsApp par bharelu form mokle. Tame e link kholo ane **ગેમમાં લગાવો** dabavo etle GitHub nu form bharelu khule.
+
+- Customer ne aa link moklo: `https://jaytailor9395.github.io/sponsor/`. Tamara phone ma ek var `https://jaytailor9395.github.io/sponsor/#malik` kholo, pachi tamaru button upar rehse.
+- `site.json` ma `contact` > `whatsapp` ma number hoy to form sidho e number par jase.
+- Page kai sachavtu nathi ane jate kai moklatu nathi. Photo, board ni jagya (`places.json`) ane board nu design game mathi j lidhela che. Vanchay evo code: JK-Store ni `jk-volleyball` branch ma `sponsor_page` folder.
+
 ## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-shield.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;APK sachi che ke nahi
 
 https://jaytailor9395.github.io/check/ link mokalo. Tya APK file ke download link banne check thay che. Lakhan `data/pages.json` ma `words` > `checkTitle`, `checkLead` vagere ma che.
