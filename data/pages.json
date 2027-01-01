@@ -607,6 +607,11 @@
       "gu": "કેવી રીતે ખબર પડે છે",
       "hi": "कैसे पता चलता है"
     },
+    "installPage": { "en": "Install with pictures", "gu": "ચિત્ર સાથે ઇન્સ્ટોલ કરો", "hi": "तस्वीरों के साथ इंस्टॉल करें" },
+    "installFor": { "en": "Install JK Store first. {name} is inside it.", "gu": "પહેલાં JK Store ઇન્સ્ટોલ કરો. {name} એની અંદર છે.", "hi": "पहले JK Store इंस्टॉल करें। {name} उसके अंदर है।" },
+    "installNow": { "en": "The download has started. Now do this.", "gu": "ડાઉનલોડ શરૂ થયું. હવે આટલું કરો.", "hi": "डाउनलोड शुरू हो गया। अब यह करें।" },
+    "openInStore": { "en": "JK Store is installed? Open {name}", "gu": "JK Store ઇન્સ્ટોલ થઈ ગયું? {name} ખોલો", "hi": "JK Store इंस्टॉल हो गया? {name} खोलें" },
+    "otherApps": { "en": "More JK apps", "gu": "JK ની બીજી એપ", "hi": "JK के और ऐप" },
     "checking": {
       "en": "Checking the file…",
       "gu": "ફાઇલ તપાસાય છે…",

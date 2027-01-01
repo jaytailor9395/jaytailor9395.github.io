@@ -157,6 +157,14 @@ https://jaytailor9395.github.io/history/ par darek app na **Update** (navu versi
 
 `vb` page: `?r=ABCDE` room, `?c=ABCDEFGHJK` clan, `?f=ABCDEFGHJK` mitra. JK Volleyball game WhatsApp par aa link moke che, adta e game khule che. Game na hoy to page par code, rit ane **JK Store mathi game lo** nu button dekhay che.
 
+## Install na step ane nani photo
+
+https://jaytailor9395.github.io/install/ par install na step chitra sathe che. Lakhan `site.json` ma `contact` > `steps` mathi ave che.
+
+App na page par "Get it in JK Store" dabave etle phone ma JK Store hoy to e app sidhi tya khule che, na hoy to install nu page khule che.
+
+App na photo ni nani copy GitHub jate banave che, jethi website jaldi khule. Photo par dabave tyare asli photo khule che. Navi app na photo pehla thoda kalak asli size ma dekhay, pachhi jate nana thai jay. Kai karvanu nathi.
+
 ## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-shield.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;APK sachi che ke nahi
 
 https://jaytailor9395.github.io/check/ link mokalo. Tya APK file ke download link banne check thay che. Lakhan `data/pages.json` ma `words` > `checkTitle`, `checkLead` vagere ma che.
