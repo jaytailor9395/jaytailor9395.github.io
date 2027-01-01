@@ -2,6 +2,10 @@
   "first": ["How do I install JK Store?", "Is my APK real?", "The download stopped. What now?", "Is it free?"],
   "topics": [
     {
+      "title": {"en": "Check my APK", "gu": "મારી APK તપાસો", "hi": "मेरी APK जाँचें"},
+      "open": "Is my APK real?"
+    },
+    {
       "title": {"en": "Install JK Store", "gu": "JK Store ઇન્સ્ટોલ કરવું", "hi": "JK Store इंस्टॉल करना"},
       "ask": ["How do I install JK Store?", "Which phones does it work on?", "Where is the file I downloaded?", "The Install button does not work, or it asks for permission", "Do I need to download every game from the website?", "Is it free?"]
     },
@@ -31,6 +35,10 @@
       "ask": ["What is new?", "How do I make a festival card?", "Which languages are there?"]
     }
   ],
+  "after": {
+    "good": ["Google Play Protect asks to scan. What do I do?", "The Install button does not work, or it asks for permission", "Installing the first game from JK Store"],
+    "bad": ["How do I install JK Store?", "Where is the file I downloaded?", "Why does my phone show a warning?"]
+  },
   "names": {
     "com.jk.cargame": "car gadi gaadi kar driving ગાડી કાર गाड़ी कार",
     "com.jk.ludo": "ludo luddo ludu લૂડો લુડો लूडो लुडो",
@@ -65,8 +73,7 @@
       "from": "Why does my phone show a warning?",
       "words": "warning warn harmful unsafe danger dangerous virus risk safe safety secure chetavni khatro surakshit salamat ~blocked block allow unknown source ચેતવણી વાયરસ સુરક્ષિત સલામત ખતરો चेतावनी वायरस सुरक्षित खतरा",
       "next": ["Is my APK real?", "Google Play Protect asks to scan. What do I do?", "It says harmful, or it blocks the app"],
-      "link": "check/",
-      "button": {"en": "Check my file", "gu": "મારી ફાઇલ તપાસો", "hi": "मेरी फ़ाइल जाँचें"}
+      "check": true
     },
     {
       "from": "Google Play Protect asks to scan. What do I do?",
@@ -113,11 +120,10 @@
     },
     {
       "q": {"en": "Is my APK real?", "gu": "મારી APK સાચી છે?", "hi": "मेरी APK असली है?"},
-      "a": {"en": "Choose the file on the Check page. It tells you at once if the file is from JK. You can check a download link there too.", "gu": "તપાસો પેજ પર ફાઇલ પસંદ કરો. ફાઇલ JK ની છે કે નહીં એ તરત દેખાશે. ત્યાં ડાઉનલોડ લિંક પણ તપાસી શકાય.", "hi": "जाँचें पेज पर फ़ाइल चुनें। फ़ाइल JK की है या नहीं, तुरंत दिखेगा। वहाँ डाउनलोड लिंक भी जाँच सकते हैं।"},
+      "a": {"en": "Choose the APK here. You will see at once if it is from JK. To check a download link, paste it in the box below and send it.", "gu": "અહીં જ APK પસંદ કરો. JK ની છે કે નહીં એ તરત દેખાશે. ડાઉનલોડ લિંક તપાસવી હોય તો નીચે પેસ્ટ કરીને મોકલો.", "hi": "यहीं APK चुनें। JK की है या नहीं, तुरंत दिखेगा। डाउनलोड लिंक जाँचनी हो तो नीचे पेस्ट करके भेजें।"},
       "words": "real fake asli nakli sachi sacho khoti original check tapas tapasvi verify apk file link duplicate sha સાચી ખોટી નકલી અસલી તપાસ ફાઇલ લિંક असली नकली जाँच फ़ाइल लिंक",
       "next": ["Why does my phone show a warning?", "Google Play Protect asks to scan. What do I do?", "It says harmful, or it blocks the app"],
-      "link": "check/",
-      "button": {"en": "Open Check", "gu": "તપાસો ખોલો", "hi": "जाँचें खोलें"}
+      "check": true
     },
     {
       "q": {"en": "The game does not open", "gu": "ગેમ ખૂલતી નથી", "hi": "गेम नहीं खुलता"},
@@ -176,8 +182,7 @@
     {
       "from": "It says harmful, or it blocks the app",
       "words": "harmful harmfull blocked block rokyu rokay roke ~protect હાર્મફુલ રોકે બ્લોક हार्मफुल ब्लॉक रोके",
-      "link": "check/",
-      "button": {"en": "Check my file", "gu": "મારી ફાઇલ તપાસો", "hi": "मेरी फ़ाइल जाँचें"},
+      "check": true,
       "next": ["Is my APK real?", "How do I see that Play Protect is on?", "It is still not working"]
     },
     {
