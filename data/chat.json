@@ -48,6 +48,8 @@
   },
   "words": {
     "title": {"en": "JK Help", "gu": "JK મદદ", "hi": "JK मदद"},
+    "online": {"en": "Online 24 hours", "gu": "24 કલાક ઓનલાઇન", "hi": "24 घंटे ऑनलाइन"},
+    "offline": {"en": "No internet. Answers still work.", "gu": "ઇન્ટરનેટ નથી. જવાબ તોય મળશે.", "hi": "इंटरनेट नहीं है। जवाब फिर भी मिलेंगे।"},
     "note": {"en": "Automatic answers. What you type stays on your phone.", "gu": "જાતે મળતા જવાબ. તમે જે લખો એ તમારા ફોનમાં જ રહે છે.", "hi": "अपने आप मिलने वाले जवाब। आप जो लिखते हैं वह आपके फ़ोन में ही रहता है।"},
     "hello": {"en": "Hello. What do you need help with?", "gu": "નમસ્તે. શેમાં મદદ જોઈએ છે?", "hi": "नमस्ते। किसमें मदद चाहिए?"},
     "thanks": {"en": "Glad it helped.", "gu": "મદદ થઈ એનો આનંદ છે.", "hi": "मदद हुई, अच्छा लगा।"},
