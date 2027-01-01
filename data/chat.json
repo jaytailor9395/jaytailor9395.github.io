@@ -19,7 +19,7 @@
     },
     {
       "title": {"en": "Is it safe?", "gu": "સલામત છે?", "hi": "सुरक्षित है?"},
-      "ask": ["Is my APK real?", "Why does my phone show a warning?", "What happens to my data?", "Which permissions does an app ask for?", "Who makes these apps?"]
+      "ask": ["Is my APK real?", "Why does my phone show a warning?", "What happens to my data?", "Which permissions does an app ask for?", "What are the terms?", "Who makes these apps?"]
     },
     {
       "title": {"en": "Download and update", "gu": "ડાઉનલોડ અને અપડેટ", "hi": "डाउनलोड और अपडेट"},
@@ -28,7 +28,7 @@
     {
       "title": {"en": "Games and apps", "gu": "ગેમ અને એપ", "hi": "गेम और ऐप"},
       "apps": true,
-      "ask": ["Installing the first game from JK Store", "How big are the apps?", "Can I send an app to a friend without internet?", "Can I write a review?"]
+      "ask": ["What is new?", "Installing the first game from JK Store", "How big are the apps?", "Can I send an app to a friend without internet?", "Can I write a review?"]
     },
     {
       "title": {"en": "Something is not working", "gu": "કંઈક ચાલતું નથી", "hi": "कुछ काम नहीं कर रहा"},
@@ -75,6 +75,7 @@
     }
   },
   "after": {
+    "app": ["How do I install JK Store?", "Installing the first game from JK Store", "Can I send an app to a friend without internet?"],
     "good": ["Google Play Protect asks to scan. What do I do?", "The Install button does not work, or it asks for permission", "Installing the first game from JK Store"],
     "bad": ["How do I install JK Store?", "Where is the file I downloaded?", "Why does my phone show a warning?"]
   },
@@ -97,6 +98,8 @@
     "helped": {"en": "Did this work?", "gu": "આનાથી થઈ ગયું?", "hi": "इससे हो गया?"},
     "yes": {"en": "Yes", "gu": "હા", "hi": "हाँ"},
     "no": {"en": "No", "gu": "ના", "hi": "नहीं"},
+    "about": {"en": "About this app", "gu": "આ એપ વિશે", "hi": "इस ऐप के बारे में"},
+    "onAndroid": {"en": "This app is for Android phones. Open this website on one to install it.", "gu": "આ એપ Android ફોન માટે છે. ઇન્સ્ટોલ કરવા આ વેબસાઇટ Android ફોનમાં ખોલો.", "hi": "यह ऐप Android फ़ोन के लिए है। इंस्टॉल करने के लिए यह वेबसाइट Android फ़ोन में खोलें।"},
     "pick": {"en": "Choose your question", "gu": "તમારો સવાલ પસંદ કરો", "hi": "अपना सवाल चुनें"},
     "next": {"en": "Want to know more?", "gu": "હજી કંઈ જાણવું છે?", "hi": "और कुछ जानना है?"},
     "topics": {"en": "All topics", "gu": "બધા વિષય", "hi": "सारे विषय"},
@@ -108,28 +111,30 @@
   "answers": [
     {
       "from": "How do I install JK Store?",
+      "a": {"en": "Tap Download JK Store here and follow these steps.", "gu": "અહીં જ JK Store ડાઉનલોડ કરો દબાવો અને આ સ્ટેપ કરો.", "hi": "यहीं JK Store डाउनलोड करें दबाएँ और ये स्टेप करें।"},
       "words": "~install ~instal ~instol installation nakhvu nakhvi nakhu nakhi nakhvani lagavvu dalna dale ~download ~daunlod melvvi joiye ~ઇન્સ્ટોલ ~ઈન્સ્ટોલ નાખવું નાખવી નાખું ~ડાઉનલોડ ~इंस्टॉल ~इंस्टाल ~डाउनलोड डालें डालना",
       "no": "The Install button does not work, or it asks for permission",
       "next": ["Google Play Protect asks to scan. What do I do?", "The Install button does not work, or it asks for permission", "Where is the file I downloaded?"],
-      "link": "install/",
-      "button": {"en": "See it with pictures", "gu": "ચિત્ર સાથે જુઓ", "hi": "तस्वीरों के साथ देखें"}
+      "show": "install"
     },
     {
       "from": "Why does my phone show a warning?",
+      "a": {"en": "Android shows a warning for any app that does not come from the Play Store. Make sure you downloaded the file from this website, or check it here. If it is not from JK, do not install it.", "gu": "Play Store સિવાયની કોઈ પણ એપ માટે Android ચેતવણી બતાવે છે. ફાઇલ આ વેબસાઇટ પરથી જ લીધી છે એ જોઈ લો, અથવા અહીં જ તપાસો. JK ની ન હોય તો ઇન્સ્ટોલ ન કરો.", "hi": "Play Store के बाहर के हर ऐप के लिए Android चेतावनी दिखाता है। देख लें कि फ़ाइल इसी वेबसाइट से ली है, या यहीं जाँचें। JK की न हो तो इंस्टॉल न करें।"},
       "words": "warning warn harmful unsafe danger dangerous virus risk safe safety secure chetavni khatro surakshit salamat ~blocked block allow unknown source ચેતવણી વાયરસ સુરક્ષિત સલામત ખતરો चेतावनी वायरस सुरक्षित खतरा",
       "next": ["Is my APK real?", "Google Play Protect asks to scan. What do I do?", "It says harmful, or it blocks the app"],
       "check": true
     },
     {
       "from": "Google Play Protect asks to scan. What do I do?",
+      "a": {"en": "This is Google's own safety check. Let it scan. If it says harmful, do not install the app.", "gu": "આ Google ની પોતાની સુરક્ષા તપાસ છે. એને સ્કેન કરવા દો. Harmful લખેલું આવે તો એપ ઇન્સ્ટોલ ન કરો.", "hi": "यह Google की अपनी सुरक्षा जाँच है। इसे स्कैन करने दें। Harmful लिखा आए तो ऐप इंस्टॉल न करें।"},
       "words": "protect playprotect block blocked scan scanning sken google સ્કેન પ્રોટેક્ટ ગૂગલ स्कैन प्रोटेक्ट गूगल",
       "no": "My screen looks different",
       "next": ["It says harmful, or it blocks the app", "My screen looks different", "How do I see that Play Protect is on?"],
-      "link": "install/#protect",
-      "button": { "en": "See every step", "gu": "દરેક સ્ટેપ જુઓ", "hi": "हर स्टेप देखें" }
+      "show": "protect"
     },
     {
       "from": "Which phones does it work on?",
+      "a": {"en": "Android 7 and newer. It does not work on iPhone. To see what a game needs, write its name here.", "gu": "Android 7 અને તેનાથી નવા ફોનમાં. iPhone માં ચાલતું નથી. કોઈ ગેમને કયું વર્ઝન જોઈએ એ જોવા અહીં એનું નામ લખો.", "hi": "Android 7 और उससे नए में। iPhone में नहीं चलता। किसी गेम को कौन सा वर्ज़न चाहिए, देखने के लिए यहाँ उसका नाम लिखें।"},
       "words": "~phone ~fon mobile android iphone ios apple laptop computer pc windows support supported chalse chalshe compatible old juno requirement ફોન મોબાઇલ આઇફોન કમ્પ્યુટર ચાલશે फोन फ़ोन मोबाइल आईफोन चलेगा कंप्यूटर",
       "next": ["How do I install JK Store?", "How big are the apps?", "Is it free?"]
     },
@@ -183,11 +188,10 @@
     },
     {
       "q": {"en": "What happens to my data?", "gu": "મારા ડેટાનું શું થાય છે?", "hi": "मेरे डेटा का क्या होता है?"},
-      "a": {"en": "Your profile name, points, lists and settings stay on your phone. Uninstalling JK Store removes them. The Privacy page has every detail.", "gu": "પ્રોફાઇલનું નામ, પોઇન્ટ, યાદી અને સેટિંગ તમારા ફોનમાં જ રહે છે. JK Store અનઇન્સ્ટોલ કરો એટલે એ જતાં રહે છે. પૂરી વિગત પ્રાઇવસી પેજ પર છે.", "hi": "प्रोफ़ाइल का नाम, पॉइंट, सूची और सेटिंग आपके फ़ोन में ही रहते हैं। JK Store अनइंस्टॉल करने पर वे हट जाते हैं। पूरी जानकारी प्राइवेसी पेज पर है।"},
+      "a": {"en": "Your profile name, points, lists and settings stay on your phone. Uninstalling JK Store removes them. Tap a line to read the full privacy policy.", "gu": "પ્રોફાઇલનું નામ, પોઇન્ટ, યાદી અને સેટિંગ તમારા ફોનમાં જ રહે છે. JK Store અનઇન્સ્ટોલ કરો એટલે એ જતાં રહે છે. પૂરી પ્રાઇવસી પોલિસી વાંચવા કોઈ લાઇન દબાવો.", "hi": "प्रोफ़ाइल का नाम, पॉइंट, सूची और सेटिंग आपके फ़ोन में ही रहते हैं। JK Store अनइंस्टॉल करने पर वे हट जाते हैं। पूरी प्राइवेसी पॉलिसी पढ़ने के लिए कोई लाइन दबाएँ।"},
       "words": "data privacy private mahiti information delete uninstall remove kadhvi kadhi permission parvangi tracking ડેટા માહિતી પ્રાઇવસી પરવાનગી કાઢવી डेटा जानकारी प्राइवेसी अनुमति हटाना",
       "next": ["Which permissions does an app ask for?", "Who makes these apps?", "Will an update remove my game's data?"],
-      "link": "privacy/",
-      "button": {"en": "Read Privacy", "gu": "પ્રાઇવસી વાંચો", "hi": "प्राइवेसी पढ़ें"}
+      "show": "privacy"
     },
     {
       "q": {"en": "Will it use my mobile data?", "gu": "મોબાઇલ ડેટા વપરાશે?", "hi": "मोबाइल डेटा लगेगा?"},
@@ -206,16 +210,14 @@
       "a": {"en": "Write your name, choose a festival, then send the card or save the picture.", "gu": "નામ લખો, તહેવાર પસંદ કરો, પછી કાર્ડ મોકલો અથવા ચિત્ર સેવ કરો.", "hi": "नाम लिखें, त्योहार चुनें, फिर कार्ड भेजें या तस्वीर सेव करें।"},
       "words": "card festival tahevar tehvar wish diwali uttarayan holi navratri કાર્ડ તહેવાર દિવાળી ઉત્તરાયણ कार्ड त्योहार दिवाली होली",
       "next": ["What is new?", "Which languages are there?"],
-      "link": "card/",
-      "button": {"en": "Make a card", "gu": "કાર્ડ બનાવો", "hi": "कार्ड बनाएँ"}
+      "show": "card"
     },
     {
       "q": {"en": "What is new?", "gu": "નવું શું છે?", "hi": "नया क्या है?"},
-      "a": {"en": "The News page lists the newest version of every app.", "gu": "સમાચાર પેજ પર દરેક એપનું છેલ્લું વર્ઝન અને એમાં શું નવું છે એ દેખાય છે.", "hi": "समाचार पेज पर हर ऐप का नया वर्ज़न और उसमें क्या नया है, दिखता है।"},
+      "a": {"en": "The newest version of every app. Tap one to see what changed.", "gu": "દરેક એપનું છેલ્લું વર્ઝન. શું નવું છે એ જોવા દબાવો.", "hi": "हर ऐप का सबसे नया वर्ज़न। क्या नया है, देखने के लिए दबाएँ।"},
       "words": "new news navu nava naya whatsnew changes changelog નવું સમાચાર नया समाचार",
       "next": ["How do I get updates?", "Will an update remove my game's data?"],
-      "link": "news/",
-      "button": {"en": "Open News", "gu": "સમાચાર ખોલો", "hi": "समाचार खोलें"}
+      "show": "news"
     },
     {
       "q": {"en": "Can I write a review?", "gu": "રિવ્યૂ લખી શકું?", "hi": "रिव्यू लिख सकता हूँ?"},
@@ -231,6 +233,7 @@
     },
     {
       "from": "It says harmful, or it blocks the app",
+      "a": {"en": "Do not install it, and do not turn Play Protect off.\nCheck the file here. If it is not from JK, delete it and download it again from here.\nIf the file is real and is still blocked, leave it and try again when a new version comes. If you already have JK Store, tell us there: open Settings, then Help, then Report a problem.", "gu": "એને ઇન્સ્ટોલ ન કરો, અને Play Protect બંધ ન કરો.\nફાઇલ અહીં જ તપાસો. JK ની ન હોય તો કાઢી નાખો અને અહીંથી ફરી ડાઉનલોડ કરો.\nફાઇલ સાચી હોય તોય રોકે તો રહેવા દો અને નવું વર્ઝન આવે ત્યારે ફરી પ્રયત્ન કરો. JK Store પહેલેથી હોય તો એમાં અમને જણાવો: સેટિંગ, પછી મદદ, પછી સમસ્યા જણાવો.", "hi": "उसे इंस्टॉल न करें, और Play Protect बंद न करें।\nफ़ाइल यहीं जाँचें। JK की न हो तो हटा दें और यहीं से फिर डाउनलोड करें।\nफ़ाइल असली हो फिर भी रोके तो रहने दें और नया वर्ज़न आने पर फिर कोशिश करें। JK Store पहले से हो तो उसमें हमें बताएँ: सेटिंग, फिर मदद, फिर समस्या बताएँ।"},
       "words": "harmful harmfull blocked block rokyu rokay roke ~protect હાર્મફુલ રોકે બ્લોક हार्मफुल ब्लॉक रोके",
       "check": true,
       "no": "It is still not working",
@@ -251,8 +254,6 @@
     {
       "from": "How do I see that Play Protect is on?",
       "words": "~protect enabled enable status ~chalu",
-      "link": "install/#protect",
-      "button": {"en": "See every step", "gu": "દરેક સ્ટેપ જુઓ", "hi": "हर स्टेप देखें"},
       "next": ["Google Play Protect asks to scan. What do I do?", "It says harmful, or it blocks the app"]
     },
     {
@@ -288,15 +289,17 @@
     },
     {
       "q": {"en": "Which permissions does an app ask for?", "gu": "એપ કઈ પરવાનગી માગે છે?", "hi": "ऐप कौन सी अनुमति माँगता है?"},
-      "a": {"en": "Open the app's page on this website. It lists every permission and what it is for.", "gu": "આ વેબસાઇટ પર એ એપનું પેજ ખોલો. દરેક પરવાનગી અને એ શેના માટે છે એ ત્યાં લખેલું છે.", "hi": "इस वेबसाइट पर उस ऐप का पेज खोलें। हर अनुमति और वह किसलिए है, वहाँ लिखा है।"},
+      "a": {"en": "Tap an app to see what it asks for and why.", "gu": "એપ દબાવો એટલે એ કઈ પરવાનગી માગે છે અને શેના માટે એ દેખાશે.", "hi": "ऐप दबाएँ, वह कौन सी अनुमति और किसलिए माँगता है, दिखेगा।"},
       "words": "permissions parvangi mic microphone camera પરવાનગી માઇક अनुमति माइक",
-      "next": ["What happens to my data?", "Is my APK real?"]
+      "next": ["What happens to my data?", "Is my APK real?"],
+      "show": "permissions"
     },
     {
       "q": {"en": "How big are the apps?", "gu": "એપ કેટલી મોટી છે?", "hi": "ऐप कितने बड़े हैं?"},
-      "a": {"en": "The size is on every app's page, next to the version.", "gu": "દરેક એપના પેજ પર વર્ઝનની બાજુમાં સાઇઝ લખેલી છે.", "hi": "हर ऐप के पेज पर वर्ज़न के पास साइज़ लिखा है।"},
+      "a": {"en": "This is the download size of each app.", "gu": "દરેક એપની ડાઉનલોડ સાઇઝ આ છે.", "hi": "हर ऐप का डाउनलोड साइज़ यह है।"},
       "words": "size space storage jagya big moti mb સાઇઝ જગ્યા साइज़ जगह",
-      "next": ["Will it use my mobile data?", "Which phones does it work on?"]
+      "next": ["Will it use my mobile data?", "Which phones does it work on?"],
+      "show": "sizes"
     },
     {
       "q": {"en": "It is still not working", "gu": "હજી પણ થતું નથી", "hi": "अभी भी नहीं हो रहा"},
@@ -304,6 +307,13 @@
       "words": "still haji hajipan again હજી अभी",
       "no": "How do I report a problem?",
       "next": ["How do I report a problem?", "Is my APK real?"]
+    },
+    {
+      "q": {"en": "What are the terms?", "gu": "નિયમો અને શરતો શું છે?", "hi": "नियम और शर्तें क्या हैं?"},
+      "a": {"en": "Tap a line to read it.", "gu": "વાંચવા માટે લાઇન દબાવો.", "hi": "पढ़ने के लिए लाइन दबाएँ।"},
+      "words": "terms conditions rules sharat sharato niyam શરતો નિયમો शर्तें नियम",
+      "next": ["What happens to my data?", "Which permissions does an app ask for?"],
+      "show": "terms"
     }
   ]
 }

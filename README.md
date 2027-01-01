@@ -177,6 +177,8 @@ Chat ma j APK tapasay che: "Check my APK" dabavo ke lakhvani jagya ni baju nu fi
 
 Home par "Tame chhelle aavya pachhi navu" ni line jate aave che, kai karvanu nathi.
 
+Chat mathi koi bija page par javu padtu nathi. Jawab ma `show` lakho to e vastu chat ma j dekhay: `install`, `protect`, `privacy`, `terms`, `card`, `news`, `permissions`, `sizes`. Help page na jawab karta chat ma alag lakhan joie to e jawab ma `a` lakho.
+
 Chat ma sawal ni andar sawal aave che. `topics` ma pehla dekhata vishay che, ane `ask` ma e vishay na sawal. Darek jawab ma `next` etle e jawab pachhi batavvana sawal. `ask` ane `next` ma sawal nu **English naam** barabar e j lakhvu. Bhul hoy to Action ma lal nishani aave.
 
 `words` ma user je rite lakhe e badha shabdo muko. Shabd pehla `~` etle e shabd samanya che (jem ke `~download`). `from` vala jawab Help page mathi ave che, e `data/pages.json` ma badlo.
