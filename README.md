@@ -171,6 +171,8 @@ Navo jawab umervo hoy to `data/chat.json` ma `"answers": [` ni niche aa muko:
 },
 ```
 
+Chat ma sawal ni andar sawal aave che. `topics` ma pehla dekhata vishay che, ane `ask` ma e vishay na sawal. Darek jawab ma `next` etle e jawab pachhi batavvana sawal. `ask` ane `next` ma sawal nu **English naam** barabar e j lakhvu. Bhul hoy to Action ma lal nishani aave.
+
 `words` ma user je rite lakhe e badha shabdo muko. Shabd pehla `~` etle e shabd samanya che (jem ke `~download`). `from` vala jawab Help page mathi ave che, e `data/pages.json` ma badlo.
 
 ## Install na step ane nani photo
