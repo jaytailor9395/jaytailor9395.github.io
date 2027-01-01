@@ -28,9 +28,15 @@
     },
     {
       "from": "Why does my phone show a warning?",
-      "words": "warning warn harmful unsafe danger dangerous virus risk safe safety secure chetavni khatro surakshit salamat protect blocked block allow unknown source ચેતવણી વાયરસ સુરક્ષિત સલામત ખતરો चेतावनी वायरस सुरक्षित खतरा",
+      "words": "warning warn harmful unsafe danger dangerous virus risk safe safety secure chetavni khatro surakshit salamat ~blocked block allow unknown source ચેતવણી વાયરસ સુરક્ષિત સલામત ખતરો चेतावनी वायरस सुरक्षित खतरा",
       "link": "check/",
       "button": {"en": "Check my file", "gu": "મારી ફાઇલ તપાસો", "hi": "मेरी फ़ाइल जाँचें"}
+    },
+    {
+      "from": "Google Play Protect asks to scan. What do I do?",
+      "words": "protect playprotect block blocked scan scanning sken google સ્કેન પ્રોટેક્ટ ગૂગલ स्कैन प्रोटेक्ट गूगल",
+      "link": "install/#protect",
+      "button": { "en": "See every step", "gu": "દરેક સ્ટેપ જુઓ", "hi": "हर स्टेप देखें" }
     },
     {
       "from": "Which phones does it work on?",

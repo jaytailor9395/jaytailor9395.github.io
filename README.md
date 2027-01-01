@@ -177,6 +177,8 @@ Navo jawab umervo hoy to `data/chat.json` ma `"answers": [` ni niche aa muko:
 
 https://jaytailor9395.github.io/install/ par install na step chitra sathe che. Lakhan `site.json` ma `contact` > `steps` mathi ave che.
 
+E j page par niche Google Play Protect na scan vishe samaj che (https://jaytailor9395.github.io/install/#protect). Enu lakhan `data/pages.json` ma `protect` ma che.
+
 App na page par "Get it in JK Store" dabave etle phone ma JK Store hoy to e app sidhi tya khule che, na hoy to install nu page khule che.
 
 App na photo ni nani copy GitHub jate banave che, jethi website jaldi khule. Photo par dabave tyare asli photo khule che. Navi app na photo pehla thoda kalak asli size ma dekhay, pachhi jate nana thai jay. Kai karvanu nathi.

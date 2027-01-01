@@ -282,6 +282,18 @@
       },
       {
         "title": {
+          "en": "Google Play Protect asks to scan. What do I do?",
+          "gu": "Google Play Protect સ્કેન કરવાનું કહે છે, શું કરું?",
+          "hi": "Google Play Protect स्कैन करने को कहता है, क्या करूँ?"
+        },
+        "text": {
+          "en": "Tap Scan app and wait. If it says the app looks safe, tap Install. If it says harmful, do not install it. The Install page shows every step with pictures.",
+          "gu": "Scan app દબાવો અને રાહ જુઓ. સલામત લાગે છે એવું આવે તો Install દબાવો. Harmful લખેલું આવે તો ઇન્સ્ટોલ ન કરો. ઇન્સ્ટોલ પેજ પર દરેક સ્ટેપ ચિત્ર સાથે છે.",
+          "hi": "Scan app दबाएँ और रुकें। सुरक्षित लगता है, ऐसा आए तो Install दबाएँ। Harmful लिखा आए तो इंस्टॉल न करें। इंस्टॉल पेज पर हर स्टेप तस्वीर के साथ है।"
+        }
+      },
+      {
+        "title": {
           "en": "Which phones does it work on?",
           "gu": "કયા ફોનમાં ચાલે છે?",
           "hi": "किन फ़ोन में चलता है?"
@@ -350,6 +362,102 @@
           "en": "Open JK Store, go to Settings, then Help, and tap Report a problem.",
           "gu": "JK Store ખોલો, સેટિંગમાં જાઓ, પછી મદદ ખોલીને સમસ્યા જણાવો દબાવો.",
           "hi": "JK Store खोलें, सेटिंग में जाएँ, फिर मदद खोलकर समस्या बताएँ दबाएँ।"
+        }
+      }
+    ]
+  },
+  "protect": {
+    "title": {
+      "en": "If Google Play Protect asks to scan",
+      "gu": "Google Play Protect સ્કેન કરવાનું કહે તો",
+      "hi": "Google Play Protect स्कैन करने को कहे तो"
+    },
+    "lead": {
+      "en": "This is Google's own safety check. It can appear for any app that does not come from the Play Store. Let it scan.",
+      "gu": "આ Google ની પોતાની સુરક્ષા તપાસ છે. Play Store સિવાયની કોઈ પણ એપ માટે એ આવી શકે. એને સ્કેન કરવા દો.",
+      "hi": "यह Google की अपनी सुरक्षा जाँच है। Play Store के बाहर के किसी भी ऐप के लिए आ सकती है। इसे स्कैन करने दें।"
+    },
+    "link": {
+      "en": "Google Play Protect asks to scan? See what to do",
+      "gu": "Google Play Protect સ્કેન કરવાનું કહે છે? શું કરવું એ જુઓ",
+      "hi": "Google Play Protect स्कैन करने को कहता है? क्या करें, देखें"
+    },
+    "steps": [
+      {
+        "en": "Tap Scan app. Keep the internet on. Details of the app go to Google for the check.",
+        "gu": "Scan app દબાવો. ઇન્ટરનેટ ચાલુ રાખો. તપાસ માટે એપની વિગત Google ને જાય છે.",
+        "hi": "Scan app दबाएँ। इंटरनेट चालू रखें। जाँच के लिए ऐप की जानकारी Google को जाती है।"
+      },
+      {
+        "en": "Wait for the result. Do not close this screen.",
+        "gu": "પરિણામ આવે ત્યાં સુધી રાહ જુઓ. આ સ્ક્રીન બંધ ન કરો.",
+        "hi": "नतीजा आने तक रुकें। यह स्क्रीन बंद न करें।"
+      },
+      {
+        "en": "If it says the app looks safe, tap Install.",
+        "gu": "એપ સલામત લાગે છે એવું આવે તો Install દબાવો.",
+        "hi": "ऐप सुरक्षित लगता है, ऐसा आए तो Install दबाएँ।"
+      }
+    ],
+    "more": [
+      {
+        "title": {
+          "en": "It says harmful, or it blocks the app",
+          "gu": "Harmful લખેલું આવે કે એપ રોકી દે તો",
+          "hi": "Harmful लिखा आए या ऐप रोक दे तो"
+        },
+        "text": {
+          "en": "Do not install it, and do not turn Play Protect off.\nCheck the file on the Check page. If it is not from JK, delete it and download again from this website.\nIf the file is real and is still blocked, leave it and try again when a new version comes. If you already have JK Store, tell us there: open Settings, then Help, then Report a problem.",
+          "gu": "એને ઇન્સ્ટોલ ન કરો, અને Play Protect બંધ ન કરો.\nતપાસો પેજ પર ફાઇલ તપાસો. JK ની ન હોય તો કાઢી નાખો અને આ વેબસાઇટ પરથી ફરી ડાઉનલોડ કરો.\nફાઇલ સાચી હોય તોય રોકે તો રહેવા દો અને નવું વર્ઝન આવે ત્યારે ફરી પ્રયત્ન કરો. JK Store પહેલેથી હોય તો એમાં અમને જણાવો: સેટિંગ, પછી મદદ, પછી સમસ્યા જણાવો.",
+          "hi": "उसे इंस्टॉल न करें, और Play Protect बंद न करें।\nजाँचें पेज पर फ़ाइल जाँचें। JK की न हो तो हटा दें और इस वेबसाइट से फिर डाउनलोड करें।\nफ़ाइल असली हो फिर भी रोके तो रहने दें और नया वर्ज़न आने पर फिर कोशिश करें। JK Store पहले से हो तो उसमें हमें बताएँ: सेटिंग, फिर मदद, फिर समस्या बताएँ।"
+        }
+      },
+      {
+        "title": {
+          "en": "The Install button does not work, or it asks for permission",
+          "gu": "Install દબાવાતું નથી અથવા પરવાનગી માગે છે",
+          "hi": "Install नहीं दबता या अनुमति माँगता है"
+        },
+        "text": {
+          "en": "Open the phone's Settings, then Apps, then Special app access, then Install unknown apps.\nChoose the browser you downloaded with and turn on Allow from this source.\nGo back and open the file again. When JK Store is installed, you can turn this off for the browser.",
+          "gu": "ફોનની Settings ખોલો, પછી Apps, પછી Special app access, પછી Install unknown apps.\nજે બ્રાઉઝરથી ડાઉનલોડ કર્યું એ પસંદ કરો અને Allow from this source ચાલુ કરો.\nપાછા આવીને ફાઇલ ફરી ખોલો. JK Store ઇન્સ્ટોલ થઈ જાય પછી બ્રાઉઝર માટે આ બંધ કરી શકો.",
+          "hi": "फ़ोन की Settings खोलें, फिर Apps, फिर Special app access, फिर Install unknown apps।\nजिस ब्राउज़र से डाउनलोड किया उसे चुनें और Allow from this source चालू करें।\nवापस आकर फ़ाइल फिर खोलें। JK Store इंस्टॉल होने के बाद ब्राउज़र के लिए इसे बंद कर सकते हैं।"
+        }
+      },
+      {
+        "title": {
+          "en": "Installing the first game from JK Store",
+          "gu": "JK Store માંથી પહેલી ગેમ ઇન્સ્ટોલ કરતી વખતે",
+          "hi": "JK Store से पहला गेम इंस्टॉल करते समय"
+        },
+        "text": {
+          "en": "The phone asks once more, this time about JK Store. Turn on Allow from this source for JK Store.\nPlay Protect can ask to scan each game too. Do the same three steps.",
+          "gu": "ફોન ફરી એક વાર પૂછે છે, આ વખતે JK Store માટે. JK Store માટે Allow from this source ચાલુ કરો.\nPlay Protect દરેક ગેમને પણ સ્કેન કરવાનું કહી શકે. એ જ ત્રણ સ્ટેપ કરો.",
+          "hi": "फ़ोन एक बार और पूछता है, इस बार JK Store के लिए। JK Store के लिए Allow from this source चालू करें।\nPlay Protect हर गेम को भी स्कैन करने को कह सकता है। वही तीन स्टेप करें।"
+        }
+      },
+      {
+        "title": {
+          "en": "How do I see that Play Protect is on?",
+          "gu": "Play Protect ચાલુ છે એ કેવી રીતે જોવું?",
+          "hi": "Play Protect चालू है, कैसे देखें?"
+        },
+        "text": {
+          "en": "Open the Play Store, tap your photo at the top, then Play Protect. Keep it on.",
+          "gu": "Play Store ખોલો, ઉપર તમારો ફોટો દબાવો, પછી Play Protect. એને ચાલુ જ રાખો.",
+          "hi": "Play Store खोलें, ऊपर अपनी फ़ोटो दबाएँ, फिर Play Protect। इसे चालू ही रखें।"
+        }
+      },
+      {
+        "title": {
+          "en": "My screen looks different",
+          "gu": "મારી સ્ક્રીન અલગ દેખાય છે",
+          "hi": "मेरी स्क्रीन अलग दिखती है"
+        },
+        "text": {
+          "en": "The words and their order change a little from phone to phone and with the Android version. Look for Scan app and Allow from this source.",
+          "gu": "ફોન અને Android વર્ઝન પ્રમાણે શબ્દો અને ક્રમ થોડા બદલાય છે. Scan app અને Allow from this source શોધો.",
+          "hi": "फ़ोन और Android वर्ज़न के हिसाब से शब्द और क्रम थोड़े बदलते हैं। Scan app और Allow from this source ढूँढें।"
         }
       }
     ]
