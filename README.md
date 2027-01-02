@@ -104,7 +104,9 @@ App nu lakhan English ma JK Store mathi ave che. Gujarati ane Hindi `apps` > `wo
 
 ## <picture><img src="https://raw.githubusercontent.com/jaytailor9395/JK-Store/main/docs/md/i-clock.svg" width="30" height="30" align="absmiddle" alt=""></picture>&nbsp;Avnari app ("jaldi ave che")
 
-`site.json` ma `"soon": []` ne aam karo. App ni yaadi pachhi "?" sathe eni mahiti dekhase. E j English naam thi app JK Store ma ave etle aa box jate jatu rahe.
+Sauthi saru: JK-Store repo na `store/soon.json` ma lakho. E ek j jagya thi JK Store app ane website banne ma dekhay. Website `image` (poster), `icon`, `video` (trailer .mp4), `screenshots` (photo ni list), `added` (samachar ni tarikh) ane `texts` (en, gu, hi) pan batave che. Photo ane trailer `store/img/<naam>/` ma muko. App store ma aave etle jate jatu rahe.
+
+Khali website mate `site.json` ma `"soon": []` ne aam karo. App ni yaadi pachhi "?" sathe eni mahiti dekhase. E j English naam thi app JK Store ma ave etle aa box jate jatu rahe.
 
 ```json
 "soon": [
